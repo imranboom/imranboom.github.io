@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjUyNGEiLz4KICA8cGF0aCBkPSJNMTcgMjBoMjl2N0gyNXY2aDE3djdIMjV2OGgyMXY3SDE3eiIgZmlsbD0iI2Y0ZWZlNSIvPgogIDxjaXJjbGUgY3g9IjQ4IiBjeT0iNDYiIHI9IjUiIGZpbGw9IiNkOThhMmIiLz4KPC9zdmc+Cg==" />
+<title>Fabrication Easy search by Imran — Fabrication SL নম্বর খুঁজুন</title>
+<meta name="description" content="Fabrication Easy search by Imran — ERP fabrication list থেকে নাম লিখে সহজে SL নম্বর খুঁজুন। মোট ১৪৫৪টি fabrication, সার্চ ও ফিল্টারসহ।" />
+<meta name="keywords" content="Fabrication Easy search by Imran, Fabrication Easy search, Fabrication Search by Imran, Imran fabrication list, fabrication list, fabrication search, SL number, ERP fabrication, sample booking, garment fabrication" />
+<meta name="author" content="Imran" />
+<meta name="theme-color" content="#12524a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Fabrication Easy search by Imran" />
+<meta property="og:title" content="Fabrication Easy search by Imran — Fabrication SL নম্বর খুঁজুন" />
+<meta property="og:description" content="ERP fabrication list থেকে নাম লিখে সহজে SL নম্বর খুঁজুন। মোট ১৪৫৪টি fabrication।" />
+<meta property="og:locale" content="bn_BD" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Fabrication Easy search by Imran" />
+<meta name="twitter:description" content="ERP fabrication list থেকে নাম লিখে সহজে SL নম্বর খুঁজুন। মোট ১৪৫৪টি fabrication।" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Archivo:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#eef6f1; --surface:#ffffff; --surface2:#e3f0e8;
+    --ink:#12312a; --muted:#4c6a61; --line:#cfe2d7;
+    --brand:#0b6e4f; --brand-ink:#ffffff; --accent:#ffb703; --accent-ink:#3a2a00;
+    --chip:#ffffff; --mark:#ffe58a; --mark-ink:#12312a;
+    --shadow:0 10px 30px rgba(11,60,45,.12);
+    --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0c1a16; --surface:#14261f; --surface2:#1a3027;
+      --ink:#e8f4ee; --muted:#a7c4b7; --line:#27453a;
+      --brand:#2fbf8f; --brand-ink:#06231a; --accent:#ffb703; --accent-ink:#3a2a00;
+      --chip:#14261f; --mark:#8a6d00; --mark-ink:#fff7d6;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-tap-highlight-color:transparent;
+  }
+  button,input{font:inherit}
+  button{min-height:40px;cursor:pointer}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 16px 56px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:var(--brand); color:var(--brand-ink);
+    border-radius:0 0 28px 28px;
+    padding:34px 16px 26px;
+  }
+  .hero-inner{max-width:1060px;margin:0 auto}
+  .hero h1{
+    margin:0 0 6px; font-size:clamp(28px,6vw,44px); line-height:1.15; font-weight:700;
+  }
+  .hero h1 .en{font-family:"Archivo","Hind Siliguri",sans-serif;font-weight:800;letter-spacing:-.01em}
+  .hero p{margin:0;font-size:clamp(15px,3.6vw,18px);opacity:.92;max-width:640px;line-height:1.5}
+  .hero .total{
+    display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+    padding:6px 14px;border-radius:999px;font-weight:600;font-size:15px;
+  }
+  @media (prefers-color-scheme: dark){ .hero .total{background:rgba(0,0,0,.18);border-color:rgba(0,0,0,.25)} }
+  .hero .total b{font-family:"Archivo",sans-serif;font-size:17px}
+
+  /* ---------- search ---------- */
+  .searchrow{
+    position:sticky; top:10px; z-index:20; margin-top:18px;
+    display:flex;align-items:center;gap:8px;
+    background:var(--surface);border:2px solid var(--brand);
+    border-radius:999px;padding:6px 6px 6px 18px;box-shadow:var(--shadow);
+  }
+  .searchrow svg{flex:none;color:var(--brand)}
+  #q{
+    flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);
+    font-size:18px;min-height:44px;padding:0;
+  }
+  #q::placeholder{color:var(--muted)}
+  #q::-webkit-search-cancel-button{display:none}
+  #clearBtn{
+    flex:none;border:0;border-radius:999px;padding:0 18px;min-height:44px;
+    background:var(--surface2);color:var(--ink);font-weight:600;display:none;
+  }
+  #clearBtn.show{display:block}
+  .hint{margin:10px 6px 0;color:var(--muted);font-size:14.5px;line-height:1.5}
+  .examples{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .examples span{align-self:center;color:var(--muted);font-size:14.5px;font-weight:600}
+  .ex{
+    border:1.5px solid var(--line);background:var(--chip);color:var(--ink);
+    border-radius:999px;padding:6px 14px;font-size:14.5px;font-weight:600;
+  }
+  .ex:active{transform:scale(.97)}
+
+  /* ---------- filters ---------- */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
+  .fchip{
+    border:1.5px solid var(--line);background:var(--chip);color:var(--ink);
+    border-radius:999px;padding:7px 16px;font-weight:600;font-size:15px;
+  }
+  .fchip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+  .fchip .n{opacity:.75;font-weight:500;font-size:13.5px;margin-left:4px}
+
+  /* ---------- results ---------- */
+  .countbar{
+    display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+    margin:18px 2px 12px;flex-wrap:wrap;
+  }
+  #count{font-size:18px;font-weight:700}
+  #count small{color:var(--muted);font-weight:500;font-size:14.5px}
+  .grid{display:grid;grid-template-columns:1fr;gap:10px}
+  @media (min-width:760px){ .grid{grid-template-columns:1fr 1fr} }
+  .section-title{
+    display:flex;align-items:center;gap:10px;margin:22px 2px 12px;
+    font-size:19px;font-weight:700;
+  }
+  .section-title:first-child{margin-top:2px}
+  .section-title .badge{
+    background:var(--brand);color:var(--brand-ink);border-radius:999px;
+    padding:2px 12px;font-size:14px;font-weight:700;
+  }
+  .section-title small{color:var(--muted);font-weight:500;font-size:14.5px}
+  .card.exact{border:2px solid var(--brand)}
+  .near-toggle-wrap{text-align:center;margin-top:24px}
+  #nearToggle{
+    border:1.5px solid var(--brand);background:var(--surface);color:var(--brand);
+    border-radius:999px;padding:11px 28px;font-size:16px;font-weight:700;min-height:50px;
+  }
+  @media (prefers-color-scheme: dark){ #nearToggle{color:var(--brand)} }
+  .card{
+    display:flex;gap:14px;align-items:flex-start;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:14px 16px;
+  }
+  .sl{
+    flex:none;text-align:center;min-width:64px;
+    background:var(--accent);color:var(--accent-ink);
+    border-radius:14px;padding:8px 6px 6px;line-height:1.1;
+  }
+  .sl small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em}
+  .sl b{font-family:"Archivo",sans-serif;font-size:24px;font-weight:800}
+  .card-main{flex:1;min-width:0}
+  .cons{font-size:18px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+  .comp{color:var(--muted);font-size:15.5px;line-height:1.45;margin-top:2px;overflow-wrap:anywhere}
+  mark{background:var(--mark);color:var(--mark-ink);border-radius:3px;padding:0 1px}
+  .copy{
+    flex:none;border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);
+    border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;min-height:40px;
+  }
+  .copy:active{transform:scale(.96)}
+
+  .more-wrap{text-align:center;margin-top:22px}
+  #moreBtn{
+    border:0;border-radius:999px;background:var(--brand);color:var(--brand-ink);
+    padding:12px 34px;font-size:17px;font-weight:700;min-height:52px;box-shadow:var(--shadow);
+  }
+  #moreBtn[hidden]{display:none}
+
+  .empty{
+    text-align:center;background:var(--surface);border:1.5px dashed var(--line);
+    border-radius:var(--radius);padding:38px 20px;margin-top:6px;
+  }
+  .empty .big{font-size:44px;line-height:1}
+  .empty h2{margin:12px 0 6px;font-size:21px}
+  .empty p{margin:0 auto;color:var(--muted);max-width:460px;line-height:1.55}
+  .empty .actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  .empty button{border-radius:999px;padding:10px 22px;font-weight:700;font-size:15.5px;min-height:48px}
+  .btn-primary{border:0;background:var(--brand);color:var(--brand-ink)}
+  .btn-ghost{border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+
+  footer{margin-top:40px;color:var(--muted);font-size:14px;line-height:1.6;text-align:center}
+  #toast{
+    position:fixed;left:50%;transform:translate(-50%,20px);z-index:50;
+    bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:var(--ink);color:var(--bg);padding:11px 22px;border-radius:999px;
+    font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:.25s;
+    max-width:92vw;text-align:center;box-shadow:var(--shadow);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    #toast{transition:none}
+  }
+
+  .hero .byline{margin:0 0 10px;font-weight:700;font-size:15px;letter-spacing:.02em;opacity:.95}
+
+  /* ---------- welcome splash ---------- */
+  #imran-welcome-splash{position:fixed;inset:0;z-index:2147483647;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#12524a;color:#fff;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;opacity:1;visibility:visible;transition:opacity 450ms ease,visibility 450ms ease;text-align:center;padding:24px}
+  #imran-welcome-splash.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+  #imran-welcome-splash .welcome-title{margin:0;font-size:clamp(3rem,12vw,6rem);line-height:1.05;font-weight:800;letter-spacing:-.04em}
+  #imran-welcome-splash .welcome-credit{margin:14px 0 0;font-size:clamp(1rem,3.5vw,1.35rem);font-weight:500;letter-spacing:.02em}
+  @media(prefers-reduced-motion:reduce){#imran-welcome-splash{transition:none}}
+</style>
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://imranboom.github.io/" />
+<meta property="og:url" content="https://imranboom.github.io/" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Fabrication Easy search by Imran",
+  "alternateName": ["Fabrication Easy search", "Fabrication Search by Imran"],
+  "url": "https://imranboom.github.io/",
+  "inLanguage": "bn",
+  "description": "Fabrication Easy search by Imran — ERP fabrication list থেকে নাম লিখে সহজে SL নম্বর খুঁজুন। মোট ১৪৫৪টি fabrication।",
+  "author": { "@type": "Person", "name": "Imran" },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": { "@type": "EntryPoint", "urlTemplate": "https://imranboom.github.io/?q={search_term_string}" },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</head>
+<body>
+
+<div id="imran-welcome-splash" aria-label="Welcome" role="button" tabindex="0" title="Tap to continue">
+  <p class="welcome-title">Welcome</p>
+  <p class="welcome-credit">Creations by Imran..</p>
+</div>
+<script>
+  (function(){
+    var splash=document.getElementById("imran-welcome-splash");
+    if(!splash)return;
+    var hide=function(){splash.classList.add("is-hidden");};
+    window.setTimeout(hide,5000);
+    splash.addEventListener("click",hide);
+    splash.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "||e.key==="Escape")hide();});
+  })();
+</script>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="byline">Fabrication Easy search by Imran</p>
+    <h1><span class="en">Fabrication</span> খুঁজুন, <span class="en">SL</span> নম্বর পান</h1>
+    <p>ERP-তে sample booking দেওয়ার সময় আর ১ থেকে ১৫০০ পর্যন্ত খুঁজতে হবে না। Fabrication-এর নাম লিখলেই তার SL নম্বর বেরিয়ে আসবে।</p>
+    <div class="total">মোট <b id="totalN">1454</b>টি fabrication</div>
+  </div>
+</header>
+
+<main class="wrap">
+    <div class="searchrow">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" autocapitalize="off" spellcheck="false"
+             placeholder="Fabrication লিখুন… যেমন: 1x1 ly rib org cot 95"
+             aria-label="Fabrication খুঁজুন" />
+      <button id="clearBtn" type="button">মুছুন ✕</button>
+    </div>
+    <p class="hint">নিজের ভাষায় লিখলেই হবে — যেমন <b>100% cotton slub s/j</b>। হুবহু মিলে যাওয়া fabrication সবার উপরে <b>সঠিক মিল</b> হিসেবে আসবে, কাছাকাছিগুলো নিচে আলাদা থাকবে। শুধু SL নম্বর লিখলেও (যেমন <b>163</b>) খুঁজে পাবেন।</p>
+    <div class="examples" id="examples">
+      <span>উদাহরণ:</span>
+    </div>
+
+  <nav class="filters" id="filters" aria-label="Fabrication-এর ধরন অনুযায়ী বাছাই"></nav>
+
+  <div class="countbar">
+    <div id="count" role="status" aria-live="polite"></div>
+  </div>
+
+  <div id="results"></div>
+  <div id="emptySlot"></div>
+
+  <div class="more-wrap">
+    <button id="moreBtn" type="button" hidden>আরো দেখুন</button>
+  </div>
+
+  <footer>
+    একই fabrication list-এ একাধিক নম্বরে থাকলে সবগুলোই দেখানো হয় — ERP-তে যেটা মেলে সেটাই নিন।<br>
+    প্রতিটা কার্ডের <b>Copy</b> বাটনে চাপ দিলে SL নম্বরসহ পুরো নাম copy হয়ে যাবে।
+  </footer>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+var DATA = [[1,"S/J","Cotton 100%"],[2,"S/J","BCI Cot 100%"],[3,"S/J","Org Cot 100%"],[4,"S/J","[Org Cot 60-Poly 40] 100%"],[5,"S/J","[Org Cot 80-Poly 20] 100%"],[6,"S/J","[Org Cot 90-Poly 10] 100%"],[7,"S/J","[Poly 65-Org Cot 35] 100%"],[8,"S/J","Viscose 100%"],[9,"S/J","[Cot 98-Vis 2] 100%"],[10,"S/J","[Cot 90-Vis 10] 100%"],[11,"S/J","[Cot 85-Vis 15] 100%"],[12,"S/J","[Cot 70-Vis 30] 100%"],[13,"S/J","[Org Cot 99-Vis 1] 100%"],[14,"S/J","[Org Cot 95-Vis 5] 100%"],[15,"S/J","[Org Cot 90-Vis 10] 100%"],[16,"S/J","[Org Cot 85-Vis 15] 100%"],[17,"S/J","[Org Cot 70-Vis 30] 100%"],[18,"S/J","[Cot 99-Poly 1] 100%"],[19,"S/J","[Cot 98-Poly 2] 100%"],[20,"S/J","[Cot 96-Poly 4] 100%"],[21,"S/J","[Cot 95-Poly 5] 100%"],[22,"S/J","[Cot 93-Poly 7] 100%"],[23,"S/J","[Cot 92-Poly 8] 100%"],[24,"S/J","[Vis 60-Poly 40] 100%"],[25,"S/J","[Vis 65-Poly 35] 100%"],[26,"S/J","Poly 100%"],[27,"S/J","Poly Filament 100%"],[28,"S/J","Inj [Cot 80-Poly 20] 100%"],[29,"S/J","Inj [Cot 75-Poly 25] 100%"],[30,"S/J","Inj [Cot 70-Vis 30] 100%"],[31,"S/J","Inj [Cot 65-Poly 35] 100%"],[32,"1X1 RIB","Cotton 100%"],[33,"1X1 Rib","[Cot 99-Vis 1] 100%"],[34,"1X1 RIB","[Cot 98-Vis 2] 100%"],[35,"1X1 RIB","[Cot 95-Vis 5] 100%"],[36,"1X1 RIB","[Cot 90-Vis 10] 100%"],[37,"1X1 RIB","[Cot 70-Vis 30] 100%"],[38,"1X1 RIB","[Cot 60-Poly 40] 100%"],[39,"1X1 RIB","[Cot 80-Vis 20] 100%"],[40,"1X1 RIB","[Poly 65-Cot 35] 100%"],[41,"1X1 Ly Rib","Cotton 95%, Elasten 5%"],[42,"1X1 Ly Rib","[Cot 60-Poly 40] 95%, Elasten 5%"],[43,"1X1 Ly Rib","[Cot 80-Poly 20] 95%, Elasten 5%"],[44,"2X2 RIB","Cotton 100%"],[45,"2X2 RIB","[Cot 99-Vis 1] 100%"],[46,"2X2 RIB","[Cot 98-Vis 2] 100%"],[47,"2X2 RIB","[Cot 95-Vis 5] 100%"],[48,"2X2 RIB","[Cot 90-Vis 10] 100%"],[49,"2X2 RIB","[Cot 85-Vis 15] 100%"],[50,"2X2 RIB","[Cot 70-Vis 30] 100%"],[51,"2X2 RIB","[Cot 60-Vis 40] 100%"],[52,"2X2 RIB","[Cot 80-Poly 20] 100%"],[53,"2X2 RIB","[Poly 65-Cot 35] 100%"],[54,"2X2 Ly Rib","Cotton 95%, Elasten 5%"],[55,"2X2 Ly Rib","Inj [Cot 80-Poly 20] 95%, Elasten 5%"],[56,"2X2 Ly Rib","[Cot 95-Vis 5] 95%, Elasten 5%"],[57,"2X2 Ly Rib","[Cot 80-Poly 20] 95%, Elasten 5%"],[58,"2X2 Ly Rib","[Cot 60-Poly 40] 95%, Elasten 5%"],[59,"Interlock","Cotton 100%"],[60,"Interlock","[Cot 98-Vis 2] 100%"],[61,"Interlock","[Cot 95-Vis 5] 100%"],[62,"Interlock","[Cot 90-Vis 10] 100%"],[63,"Interlock","[Cot 85-Vis 15] 100%"],[64,"Interlock","[Cot 70-Vis 30] 100%"],[65,"Interlock","[Cot 60-Poly 40] 100%"],[66,"Interlock","[Cot 80-Poly 20] 100%"],[67,"Interlock","[Poly 65-Cot 35] 100%"],[68,"Drp Ndle Interlock","Cotton 100%"],[69,"Drp Ndle Interlock","[Cot 60-Poly 40] 100%"],[70,"Drp Ndle Interlock","[Cot 80-Poly 20] 100%"],[71,"Drp Ndle Interlock","[Poly 65-Cot 35] 100%"],[72,"Fleece","Cotton 100%"],[73,"Fleece","[Cot 99-Vis 1] 100%"],[74,"Fleece","[Cot 98-Vis 2] 100%"],[75,"S/J","Cot Marl 100%"],[76,"1X1 RIB","Org Cot 100%"],[77,"Fleece","[Cot 85-Vis 15] 100%"],[78,"Fleece","[Cot 70-Vis 30] 100%"],[79,"Fleece","[Cot 80-Poly 20] 100%"],[80,"Fleece","[Poly 65-Cot 35] 100%"],[81,"F/T","Cotton 100%"],[82,"F/T","[Cot 99-Vis 1] 100%"],[83,"F/T","[Cot 98-Vis 2] 100%"],[84,"F/T","[Cot 95-Vis 5] 100%"],[85,"F/T","[Cot 90-Vis 10] 100%"],[86,"F/T","[Cot 85-Vis 15] 100%"],[87,"F/T","[Cot 70-Vis 30] 100%"],[88,"F/T","[Cot 60-Poly 40] 100%"],[89,"F/T","[Cot 80-Poly 20] 100%"],[90,"F/T","[Poly 65-Cot 35] 100%"],[91,"French Terry","[Poly 60%-Cot 40%] 100%"],[92,"Pique","Cotton 100%"],[93,"Pique","[Cot 99-Vis 1] 100%"],[94,"Pique","[Cot 98-Vis 2] 100%"],[95,"Pique","[Cot 95-Vis 5] 100%"],[96,"Pique","[Cot 90-Vis 10] 100%"],[97,"Pique","[Cot 85-Vis 15] 100%"],[98,"Pique","[Cot 70-Vis 30] 100%"],[99,"Pique","[Cot 60-Poly 40] 100%"],[100,"Pique","[Cot 80-Poly 20] 100%"],[101,"Pique","[Poly 65-Cot 35] 100%"],[102,"2X2 Rib","Cotton 48%, Modal 48%, Elasten 4%"],[103,"1X1 Ly Rib","Org Cot 98%, Elasten 2%"],[104,"S/J","[Cot 95-Vis 5] 100%"],[105,"1X1 Rib P.F","Cotton 100%"],[106,"Lycra S/J","Cotton 95%, Elasten 5%"],[107,"1X1 RIB","[Cot 85-Vis 15] 100%"],[108,"S/J","[Cot 60-Poly 40] 100%"],[109,"Lycra S/J","[Cot 50-Modal 50] 95%, Elasten 5%"],[110,"Lycra S/J","[Cot 60-Poly 40] 95%, Elasten 5%"],[111,"Lycra S/J","Polyester 95%, Elasten 5%"],[112,"Fle Inside Br","[Cot 90-Vis 10] 100%"],[113,"Fleece","[Cot 60-Poly 40] 100%"],[114,"Fleece","[Cot 95-Vis 5] 100%"],[115,"1X1 Ly Rib","[Cot 95-Vis 5] 95%, Elasten 5%"],[116,"S/J","[Cot 50-Modal 50] 100%"],[117,"S/J","BCI Cot 90%, Lurex 10%"],[118,"Fleece","Inj [Cot 80-Poly 20] 100%"],[119,"Fleece","Inj [Cot 75-Poly 25] 100%"],[120,"Lycra S/J","Inj [Cot 75-Poly 25] 100%"],[121,"Fleece","Inj [Cot 70-Poly 30] 100%"],[122,"Fleece","Inj [Cot 70-Vis 30] 100%"],[123,"Fleece","Inj [Cot 65-Poly 35] 100%"],[124,"Lycra S/J","Inj [Cot 65-Poly 35] 100%"],[125,"2X2 Ly Rib","Inj [Cot 65-Poly 35] 95%, Elasten 5%"],[126,"1X1 Flat knit Rib","Cotton 100%"],[127,"Twill Tape","Cotton 100%"],[128,"S/J","66%, [Cot 95-Vis 5] 34%"],[129,"Flat Knit","Cotton 100%"],[130,"S/J","[Cot 50-Vis 50] 100%"],[131,"1X1 RIB","[Cot 50-Vis 50] 100%"],[132,"2X2 RIB","[Cot 50-Vis 50] 100%"],[133,"S/J","[Cot 99-Vis 1] 100%"],[134,"1X1 Ly Rib","[Cot 99-Vis 1] 95%, Elasten 5%"],[135,"2X2 Ly Rib","[Cot 99-Vis 1] 95%, Elasten 5%"],[136,"Lycra S/J","[Cot 99-Vis 1] 95%, Elasten 5%"],[137,"Lycra S/J","[Cot 98-Vis 2] 95%, Elasten 5%"],[138,"S/J","[Vis 65-Poly 35] 95%, Elasten 5%"],[139,"Lycra S/J","Viscose 95%, Elasten 5%"],[140,"Fle Inside Br","[Cot 80-Poly 20] 100%"],[141,"Fle Inside Br","[Cot 60-Poly 40] 100%"],[142,"Fle Inside Br","[Cot 95-Vis 5] 100%"],[143,"2X2 Ly Rib","[Cot 70-Vis 30] 95%, Elasten 5%"],[144,"S/J","[Poly 65-Cot 35] 100%"],[145,"1x1 Ly Rib","[Poly 65-Cot 35] 95%, Elasten 5%"],[146,"Lycra S/J","[Cot 95-Vis 5] 95%, Elasten 5%"],[147,"S/J","[Poly 70-Cot 30] 100%"],[148,"Lycra S/J","[Cot 70-Vis 30] 95%, Elasten 5%"],[149,"1X1 Ly Rib","[Cot 70-Vis 30] 95%, Elasten 5%"],[150,"S/J","[Cot 93-Vis 7] 100%"],[151,"S/J","[Org Cot 50-Vis 50] 100%"],[152,"Terry Fle W.out Br","[Cot 98-Vis 2] 100%"],[153,"Terry Fle W.out Br","[Cot 80-Poly 20] 100%"],[154,"Honeycomb","Cotton 100%"],[155,"Lycra S/J","[Cot 98-Vis 2] 95%, Elasten 5%"],[156,"1X1 Ly Rib","[Cot 50-Vis 50] 95%, Elasten 5%"],[157,"1X1 Rib","BCI Cot 100%"],[158,"1X1 Ly Rib","BCI Cot 95%, Elasten 5%"],[159,"S/J","[BCI Cot 95-Vis 5] 100%"],[160,"1X1 Rib","[BCI Cot 95-Vis 5] 100%"],[161,"1X1 Ly Rib","[BCI Cot 95-Vis 5] 95%, Elasten 5%"],[162,"Lycra S/J","Org Cot 95%, Elasten 5%"],[163,"1X1 Ly Rib","Org Cot 95%, Elasten 5%"],[164,"2X2 Ly Rib","Org Cot 95%, Elasten 5%"],[165,"1X1 Flat knit Rib","[BCI Cot 95-Vis 5] 100%"],[166,"Pique","BCI Cot 100%"],[167,"Pique","BCI Cot 50%, [BCI Cot 95-Vis 5] 50%"],[168,"Lycra S/J","Cot Marl 95%, Elasten 5%"],[169,"1X1 Ly Rib","Cot Marl 95%, Elasten 5%"],[170,"Terry Fle W.out Br","[Cot 60-Poly 40] 100%"],[171,"Terry Fle W.out Br","[Cot 99-Vis 1] 100%"],[172,"1X1 Flat knit Rib","BCI Cot 100%"],[173,"Fle Inside Br P. F","[Cot 80-Poly 20] 100%"],[174,"1X1 Ly Rib","[Cot 98-Vis 2] 95%, Elasten 5%"],[175,"1X1 Ly Rib","[Org Cot 99-Vis 1] 95%, Elasten 5%"],[176,"2X2 Ly Rib","[Org Cot 99-Vis 1] 95%, Elasten 5%"],[177,"Nappy S/J","[Cot 80-Poly 20] 100%"],[178,"S/J","[Cot 60-Poly 40] 25%, Cotton 75%"],[179,"S/J","[Cot 90-Poly 10] 100%"],[180,"1X1 Ly Rib","[Org Cot 95-Vis 5] 95%, Elasten 5%"],[181,"2X2 Ly Rib","[Org Cot 95-Vis 5] 95%, Elasten 5%"],[182,"1X1 Ly Rib","[Org Cot 90-Vis 10] 95%, Elasten 5%"],[183,"Terry Unbrashed","[Cot 35- Poly 65] 100%"],[184,"S/J","[Cot 80-Poly 20] 100%"],[185,"1X1 Rib","[Org Cot 99-Vis 1] 100%"],[186,"1X1 Rib","[Org Cot 95-Vis 5] 100%"],[187,"Fleece","[Cot 90-Vis 10] 100%"],[188,"S/J","Cotton 56%, [Cot 95-Vis 5] 44%"],[189,"2X2 Ly Rib","[Cot 98-Vis 2] 95%, Elasten 5%"],[190,"S/J","Cotton 56%, [Cot 98-Vis 2] 44%"],[191,"Terry Unbrashed","Cotton 100%"],[192,"S/J","[Cot 50-Modal 50] 100%"],[193,"1X1 Rib","[Cot 50-Modal 50] 100%"],[194,"Fle Inside Br Out Sde P. F","[Cot 80-Poly 20] 75% 34/S, [Cot 80-Poly 20] 25%"],[195,"2X2 Flat knit Rib","Cotton 100%"],[196,"Fleece","Cotton 70% 34/S, Cotton 30%"],[197,"Fleece","[Cot 60-Poly 40] 70%, [Cot 80-Poly 20] 30%"],[198,"Fleece","Cotton 70% 34/S, Cotton 30% 20/S"],[199,"Fleece","[Cot 80-Poly 20] 70% 30/S, [Cot 80-Poly 20] 30% 16/S"],[200,"Inject Fleece","Inj [Cot 75-Poly 25] 50% 26/S, [Cot 60-Poly 40] 35% 34/S, [Cot 60-Poly 40] 15%"],[201,"Lycra Fleece","[Vis 60-Poly 40] 95%, Elasten 5%"],[202,"1X1 Ly Rib","[Vis 60-Poly 40] 95%, Elasten 5%"],[203,"2X2 Ly Rib","[Vis 60-Poly 40] 95%, Elasten 5%"],[204,"Lycra S/J","[Vis 60-Poly 40] 95%, Elasten 5%"],[205,"Lycra Fleece","[Cot 70-Vis 30] 95%, Elasten 5%"],[206,"2X2 Ly Rib","[Cot 70-Vis 30] 95%, Elasten 5%"],[207,"Twill Tape","[Vis 60-Poly 40] 100%"],[208,"Waffle","[Cot 80-Vis 20] 100%"],[209,"S/J","[Cot 80, Poly 17.5, Poly Nep 2.5] 100%"],[210,"1X1 Ly Rib","[Cot 90-Poly 10] 95%, Elasten 5%"],[211,"F/T","[Cot 60-Poly 40] 70%, [Cot 80-Poly 20] 30%"],[212,"Lycra S/J","Cotton 47.5%, [Cot 95-Vis 5] 47.5%, Elasten 5%"],[213,"Terry Fleece","[Cot 98-Vis 2] 70% 34/S, [Cot 98-Vis 2] 30%"],[214,"Fleece","[Cot 98-Vis 2] 70% 34/S, [Cot 98-Vis 2] 30%"],[215,"Inject Fleece","Inj [Cot 80-Poly 20] 50%, [Cot 60-Poly 40] 35%, Cotton 15%"],[216,"Inject Fleece","Inj [Cot 75-Poly 25] 50%, [Cot 60-Poly 40] 35% 34/S, [Cot 60-Poly 40] 15%"],[217,"Flat Drawstring","[Cot 60-Poly 40] 100%"],[218,"Flat Drawstring","Cotton 100%"],[219,"Flat Drawstring","Inj [Cot 80-Poly 20] 100%"],[220,"Flat Drawstring","Inj [Cot 75-Poly 25] 100%"],[221,"Fleece","Org Cot 100%"],[222,"Fleece","Org Cot 70% 34/S, Org Cot 30%"],[223,"7/3 Baricated Rib","Cotton 100%"],[224,"7/3 Baricated Rib","[Cot 60-Poly 40] 100%"],[225,"Fleece","[Cot 95-Vis 5] 70%, Cotton 30%"],[226,"Flat Drawstring","[Cot 95-Vis 5] 100%"],[227,"Fleece","[Cot 70-Vis 30] 70%, Cotton 30%"],[228,"Fleece","[Cot 60-Poly 40] 70% 34/S, [Cot 60-Poly 40] 30%"],[229,"S/J","Siro[Cot 60-Poly 40] 100%"],[230,"4X1 Rib","Cotton 100%"],[231,"S/J","[Cot 60, Poly 25, Rep 15] 100%"],[232,"2X2 Ly Rib","[Cot 70-Poly 30] 97%, Elasten 3%"],[233,"1X1 Ly Rib","[Org Cot 80-Poly 20] 95%, Elasten 5%"],[234,"S/J","[Cot 65-Poly 35] 100%"],[235,"Terry Fleece","Cotton 70% 34/S, Cotton 30%"],[236,"Fleece","[Cot 98-Vis 2] 70% 34/S, [Cot 98-Vis 2] 30%"],[237,"Lycra S/J","[Org Cot 95-Vis 5] 95%, Elasten 5%"],[238,"Lycra S/J","[Org Cot 99-Vis 1] 95%, Elasten 5%"],[239,"F/T","[Cot 99-Vis 1] 60% 24/S, [Cot 99-Vis 1] 40%"],[240,"Ly French Terry","[Cot 60-Poly 40] 95%, Elasten 5%"],[241,"Fleece","[Cot 70-Poly 30] 70%, [Cot 80-Poly 20] 30%"],[242,"1X1 Ly Rib","[Cot 70-Poly 30] 95%, Elasten 5%"],[243,"2X2 Ly Rib","[Cot 70-Poly 30] 95%, Elasten 5%"],[244,"S/J","[Cot 70-Poly 30] 100%"],[245,"Inject Fleece","Inj [Cot 92-Poly 8] 50%, [Cot 60-Poly 40] 35%, Cotton 15%"],[246,"S/J","Inj [Cot 92-Poly 8] 100%"],[247,"Drawstring","Inj [Cot 92-Poly 8] 100%"],[248,"Fle Inside Br","Org Cot 100%"],[249,"Ly Fle Inside Br P.F","Cotton 95%, Elasten 5%"],[250,"1X1 Flat knit Rib","Polyester 100%"],[251,"Fleece","[Cot 60-Poly 40] 70%, Cotton 30%"],[252,"Lycra S/J","[Org Cot 60-Poly 40] 95%, Elasten 5%"],[253,"Lycra S/J","[Org Cot 70-Vis 30] 95%, Elasten 5%"],[254,"1X1 Ly Rib","[Org Cot 70-Vis 30] 95%, Elasten 5%"],[255,"2X2 Ly Rib","[Org Cot 70-Vis 30] 95%, Elasten 5%"],[256,"Lycra S/J","[Poly 65-Cot 35] 95%, Elasten 5%"],[257,"S/J","Inj [Cot 97-Poly 3] 100%"],[258,"1X1 Ly Rib","Inj [Cot 97-Poly 3] 95%, Elasten 5%"],[259,"S/J","Cotton 66%, [Cot 90-Vis 10] 34%"],[260,"F/T","[Cot 60-Poly 40] 70% 24/S, [Cot 60-Poly 40] 30%"],[261,"F/T","[Poly 65-Cot 35] 70% 24/S, [Poly 65-Cot 35] 30%"],[262,"Fle Inside Br","[Cot 80- Poly Neps 20] 100%"],[263,"2X1 Ly Rib","Cotton 95%, Elasten 5%"],[264,"S/J","BCI Cot Slub 100%"],[265,"Pique","[Poly 65-BCI Cot 35] 100%"],[266,"Pique","[BCI Cot 60-Poly 40] 100%"],[267,"Lycra S/J","Org Cot 47.5%, [Org Cot 95-Vis 5] 47.5%, Elasten 5%"],[268,"1X1 Ly Rib","Inj [Cot 75-Poly 25] 95%, Elasten 5%"],[269,"1X1 Flat Knit Rib","[Cot 93-Poly 7] 95%, Elasten 5%"],[270,"1X1 Flat Knit Rib","Cotton 88%, Poly 7%, Elasten 5%"],[271,"1X1 RIB","Cotton 100% Slub"],[272,"1X1 Ly Rib","[Cot 90-Vis 10] 95%, Elasten 5%"],[273,"Waffle","[Cot 80-Poly 20] 100%"],[274,"1X1 Flat knit Rib","Cotton 95%, [Poly 65-Cot 35] 5%"],[275,"Flat Knit","BCI Cot 100%"],[276,"Flat Knit","[Poly 65-BCI Cot 35] 100%"],[277,"Flat Knit","[Cot 60-Poly 40] 100%"],[278,"S/J","[BCI Cot 99-Vis 1] 100%"],[279,"1X1 Ly Rib","[Cot 60-Poly 40] 98%, Elasten 2%"],[280,"1X1 Ly Rib","[Cot 95-Vis 5] 98%, Elasten 2%"],[281,"S/J","Cotton 50%, [Cot 60-Poly 40] 50%"],[282,"F/T","[Cot 95-Vis 5] 70%, Cotton 30%"],[283,"1X1 Ly Rib","Inj [Cot 80-Poly 20] 95%, Elasten 5%"],[284,"Drawstring","[Vis 60-Poly 40] 100%"],[285,"1X1 Ly Rib","[Cot 80-Poly 20] 98%, Elasten 2%"],[286,"Terry Unbrush P.F","Cotton 95%, Viscose 5%"],[287,"1X1 Ly Rib","Viscose 95%, Elasten 5%"],[288,"Terry Unbrashed","Cotton 70% 24/S, Cotton 30%"],[289,"Terry Unbrush Out P.F","Cotton 85%, Viscose 15%"],[290,"Ottoman Tape","[Poly 65-Cot 35] 100%"],[291,"Fleece","[Org Cot 99-Vis 1] 70%, Org Cot 30%"],[292,"1X1 Lycra Rib","Poly 95%, Elasten 5%"],[293,"2X2 Flat knit Rib","[Cot 98-Vis 2] 78%, Cotton 22%"],[294,"2X2 Flat knit Rib","[Cot 60-Vis 40] 100%"],[295,"2X2 Flat knit Rib","[Cot 60-Poly 40] 80%, Polyester 20%"],[296,"2X2 Ly Rib","[Cot 50-Modal 50] 95%, Elasten 5%"],[297,"Lycra S/J P.F","BCI Cot 95%, Elasten 5%"],[298,"1X1 Flat knit Rib","[Cot 95-Vis 5] 86%, Poly 14%"],[299,"1X1 Flat knit Rib","[Cot 60-Poly 40] 100%"],[300,"1X1 Flat knit Rib","Cotton 81%, Poly 19%"],[301,"1X1 Flat knit Rib","[Cot 86-Poly 14] 100%"],[302,"1X1 Flat knit Rib","[Cot 66-Poly 34] 100%"],[303,"1X1 Flat knit Rib","[Cot 98-Vis 2] 66%, Poly 34%"],[304,"S/J Neps","[Cot 50-Poly 50] 100%"],[305,"1X1 Ly Rib Neps","[Cot 50-Poly 50] 95%, Elasten 5%"],[306,"1X1 Flat knit Rib","[Cot 95-Vis 5] 66%, Poly 34%"],[307,"1X1 Flat knit Rib","Cotton 86%, Poly 14%"],[308,"1X1 Ly Rib","[Cot 50-Modal 50] 95%, Elasten 5%"],[309,"S/J","Inj [Cot 85-Poly 15] 100%"],[310,"S/J","Inj [Cot 85-Vis 15] 100%"],[311,"1X1 Ly Rib","Cotton 80%, Viscose 15%, Elasten 5%"],[312,"3X3 Ly Rib","Cotton 95%, Elasten 5%"],[313,"Lycra S/J","[Cot 85-Vis 15] 95%, Elasten 5%"],[314,"1X1 Ly Rib","[Cot 85-Vis 15] 95%, Elasten 5%"],[315,"Lycra S/J","[Cot 60-Poly 40] 74%, Cotton 21%, Elasten 5%"],[316,"2X2 Ly Rib","BCI Cot 95%, Elasten 5%"],[317,"1X1 Ly Rib","BCI Cot 95%, Elasten 5%"],[318,"Lycra Fleece","Cotton 95%, Elasten 5%"],[319,"Fle Inside Br","[Cot 80-Poly 20] 42% 26/S, [Cot 80-Poly 20] 28% 30/S, [Cot 80-Poly 20] 30%"],[320,"Fle Inside Br","[Cot 60-Poly 40] 70%, [Cot 80-Poly 20] 30%"],[321,"Fle Inside Br","[Cot 60-Poly 40] 72%, [Cot 80-Poly 20] 28%"],[322,"Fle Inside Br","[Cot 80-Poly 20] 70% 30/S, [Cot 80-Poly 20] 30%"],[323,"Fle Inside Br","[Cot 80-Poly 20] 72% 34/S, [Cot 80-Poly 20] 28%"],[324,"Terry Fleece","Cotton 60% 20/S, Cotton 40%"],[325,"2X2 Lycra RIB","[Cot 98-Vis 2] 95%, Elasten 5%"],[326,"Inject Fleece","Inj [Cot 75-Poly 25] 50%, [Cot 60-Poly 40] 35%, Cotton 15%"],[327,"1X1 Ly Rib","Inj [Cot 75-Poly 25] 47.5%, Cotton 47.5%, Elasten 5%"],[328,"2X2 Ly Rib","Inj [Cot 75-Poly 25] 47.5%, Cotton 47.5%, Elasten 5%"],[329,"2X2 Flat knit Rib","Inj [Cot 75-Poly 25] 86.66%, [Cot 60-Poly 40] 13.34%"],[330,"1X1 Flat Knit Rib","[Cot 95-Vis 5] 100%"],[331,"Interlock","[Cot 99-Vis 1] 100%"],[332,"S/J","Inj [Cot 93-Black Vis 7] 100%"],[333,"S/J","Inj [Cot 95-Poly 5] 100%"],[334,"S/J","Cotton 69%, [Cot 60-Poly 40] 31%"],[335,"2X2 Ly Rib","[Cot 60-Poly 40] 97%, Elasten 3%"],[336,"T/F","[Cot 80-Poly 20] 70% 26/S, [Cot 80-Poly 20] 30%"],[337,"S/J","Cot Slub 100%"],[338,"2X2 Ly Rib","Inj [Cot 75-Poly 25] 95%, Elasten 5%"],[339,"Pique","[Cot 60-Poly 40] 50%, Cotton 50%"],[340,"Terry Unbrush","[Cot 60-Poly 40] 42% 26/S, [Cot 60-Poly 40] 28% 30/S, [Cot 60-Poly 40] 30%"],[341,"Lycra F/T","[Cot 70-Vis 30] 65%, Cotton 30%, Elasten 5%"],[342,"S/J","[Cot 90-Poly 10] 72%, Cotton 28%"],[343,"S/J","Cot Slub 90%, Viscose 10%"],[344,"Fleece","[Cot 60-Poly 40] 66% 20/S, [Cot 60-Poly 40] 34%"],[345,"1X1 RIB","Cot Marl 100%"],[346,"Fleece","[Poly 60%-Cot 40%] 70% 24/S, [Poly 60%-Cot 40%] 30%"],[347,"2X2 Ly Rib","[Poly 60%-Cot 40%] 95%, Elasten 5%"],[348,"S/J","[Poly 60%-Cot 40%] 100%"],[349,"Fleece","[Cot 80-Poly 20] 70% 26/S, [Cot 80-Poly 20] 30%"],[350,"2X2 Flat knit Rib","[Cot 60-Poly 40] 100%"],[351,"Lycra S/J","[Org Cot 99-Vis 1] 95%, Elasten 5%"],[352,"Fleece","[Poly 65-Cot 35] 72% 34/S, [Cot 80-Poly 20] 28% 20/S"],[353,"Drp Ndle Interlock","Org Cot 100%"],[354,"S/J","Cot Slub 66.36%, [Cot Slub 70-Vis 30] 33.64%"],[355,"S/J","[Cot Slub 70-Vis 30] 100%"],[356,"Pique","Cotton 97.48%, [Cot 85-Vis 15] 2.52%"],[357,"S/J","[Org Cot Slub 90-Vis10] 100%"],[358,"S/J","[Cot Slub 95-Vis 5] 100%"],[359,"S/J","Cot Slub 77%, [Cot Slub 95-Vis 5] 23%"],[360,"Ly Terry Unb","Inj [Cot 95-Vis 5] 57%, [Cot 95-Vis 5] 38%, Elasten 5%"],[361,"S/J","[Cot Slub 98-Vis 2] 100%"],[362,"S/J","Cot Slub 50%, Cot Marl 50%"],[363,"S/J","Cot Slub 83%, Cot Marl 17%"],[364,"S/J","[Cot Slub 60-Vis 40] 100%"],[365,"S/J","[Cot Slub 60-Poly 40] 100%"],[366,"S/J","Org Cot Slub 100%"],[367,"Fleece","Cot Slub 100%"],[368,"S/J","[BCI Cot Slub 95-Vis 5] 100%"],[369,"F/T","Org Cot Slub 100%"],[370,"French Terry","Cot Slub 100%"],[371,"S/J","[Org Cot Slub 50-Vis 50] 100%"],[372,"Lycra S/J","[BCI Cot 60-Poly 40] 95%, Elasten 5%"],[373,"Lycra S/J","[BCI Cot 80-Poly 20] 95%, Elasten 5%"],[374,"Lycra S/J","[BCI Cot 95-Vis 5] 95%, Elasten 5%"],[375,"Lycra S/J","[BCI Cot 99-Vis 1] 95%, Elasten 5%"],[376,"2X2 Flat knit Rib","Inj [Cot 80-Poly 20] 86.66%, [Cot 60-Poly 40] 13.34%"],[377,"2X2 Flat knit Rib","[Cot 70-Vis 30] 86.36%, Cotton 13.64%"],[378,"S/J","Cot Marl Slub 100%"],[379,"Fleece","Siro[Cot 60-Poly 40] 100%"],[380,"Pique","Org Cot 100%"],[381,"1X1 RIB","[Cot 80-Poly 20] 100%"],[382,"Fleece","[Cot 60-Poly 40] 70% 26/S, [Cot 60-Poly 40] 30%"],[383,"S/J","Inj [Cot 98-Black Vis 2] 100%"],[384,"S/J","[Cot 45% - Mod 35% - Poly 20%] 100%"],[385,"Pique","[Org Cot 95-Vis 5] 100%"],[386,"Pique","[Org Cot 80-Vis 20] 100%"],[387,"1x1 Ly Rib","[Poly 65-BCI Cot 35] 95%, Elasten 5%"],[388,"1x1 Ly Rib","[Poly 65-Org Cot 35] 95%, Elasten 5%"],[389,"Pique","Org Cot 50%, [Org Cot 80-Vis 20] 50%"],[390,"Pique","Org Cot 50%, [Org Cot 95-Vis 5] 50%"],[391,"French Terry","[Cot 60-Poly 40] 60% 26/S, [Cot 60-Poly 40] 40%"],[392,"French Terry","Cotton 50% 24/S, Cotton 50%"],[393,"Fleece","[Cot 95-Vis 5] 60% 26/S, [Cot 95-Vis 5] 40%"],[394,"2X2 RIB","[Cot 60-Poly 40] 100%"],[395,"2X2 RIB","[Cot 95-Vis 5] 62.5%, Cotton 37.5%"],[396,"Lycra Pique","Cotton 95%, Elasten 5%"],[397,"S/J","Inj [Cot 50-Poly 50] 100%"],[398,"1X1 Ly Rib","Inj [Cot 50-Poly 50] 95%, Elasten 5%"],[399,"S/J","[Cot 95-Vis 5] 85%, Cotton 15%"],[400,"F/T","[Cot 65-Poly 35] 70%, Cotton 30%"],[401,"F/T","Cotton 70% 24/S, Cotton 30%"],[402,"Lycra S/J","Cotton 61%, Poly 31%, Elasten 8%"],[403,"1X1 Baricated Rib","Cotton 100%"],[404,"1X1 Flat Knit Rib","[BCI Cot 60-Poly 40] 100%"],[405,"Terry Fleece","Cotton 95%, Viscose 5%"],[406,"Terry Fleece","[Cot 95-Vis 5] 50%, [Cot 95-Vis 5] 50%"],[407,"Lycra S/J","BCI Cot 95%, Elasten 5%"],[408,"Terry Fleece Brushed","[Cot 60-Poly 40] 100%"],[409,"Terry Fleece Brush","Cotton 100%"],[410,"Fleece","[Poly 65-Cot 35] 72%, Cotton 28%"],[411,"2X2 Ly Rib","[Poly 65-Cot 35] 95%, Elasten 5%"],[412,"Terry Fleece","[Cot 90-Vis 10] 100%"],[413,"Terry Fleece","[Cot 60-Poly 40] 100%"],[414,"1X1 Ly Rib","Siro[Cot 60-Poly 40] 95%, Elasten 5%"],[415,"Terry Fleece","[Cot Slub 98-Vis 2] 100%"],[416,"Terry Fleece","[Cot 70-Vis 30] 100%"],[417,"Fle Inside Br","[Cot 70-Vis 30] 100%"],[418,"Terry Fleece Brushed","[Cot 95-Vis 5] 100%"],[419,"Fleece","[Cot 70-Poly 30] 100%"],[420,"Lycra Fleece","[Poly 60%-Cot 40%] 95%, Elasten 5%"],[421,"Fleece","[Cot 85-Vis 15] 42% 26/S, [Cot 85-Vis 15] 28% 30/S, [Cot 85-Vis 15] 30%"],[422,"2X2 Ly Rib","[Cot 85-Vis 15] 95%, Elasten 5%"],[423,"1X1 RIB","[Org Cot 80-Poly 20] 100%"],[424,"1X1 RIB","Org Cot 95%, [Org Cot 95-Vis 5] 5%"],[425,"4X4 Drp Ndl Intrlock","Cotton 100%"],[426,"S/J","Inj[Cot 93 - Poly 7] 100%"],[427,"Br Flce","Inj[Cot 93 - Poly 7] 50%, [Cot 60-Poly 40] 35%, 15%"],[428,"Lycra T/F","[Cot 90-Vis 10] 95%, Elasten 5%"],[429,"S/J","Cotton 30% 26/S, [Cot 80-Poly 20] 35%, Cotton 35%"],[430,"S/J","Cotton 65%, [Cot 99-Vis 1] 35%"],[431,"Waffle Pique","[Cot 60-Poly 40] 100%"],[432,"S/J","[Cot Slub 50-Modal 50] 100%"],[433,"Lycra Fleece","[Cot 90-Vis 10] 95%, Elasten 5%"],[434,"S/J","[Cot 60, Recycle 30, Vis 10] 100%"],[435,"1X1 RIB","Cot Slub 100%"],[436,"Lycra T/F","[Cot 70-Vis 30] 95%, Elasten 5%"],[437,"S/J","[Cot 70-Recycle 30] 100%"],[438,"S/J","[Cot Slub 80-Recycle 20] 100%"],[439,"S/J","[Cot Slub 50-Vis 50] 100%"],[440,"1X1 Ly Rib","[Cot Slub 50-Vis 50] 95%, Elasten 5%"],[441,"Br Flce","Inj [Cot 96-Poly 4] 50%, [Cot 60-Poly 40] 35%, 15%"],[442,"S/J","[Cot 50-Poly 50] 100%"],[443,"2X2 RIB","[Vis 60-Poly 40] 100%"],[444,"Terry Fleece","Cotton 100%"],[445,"Fleece","[Org Cot 95-Vis 5] 70%, Org Cot 30%"],[446,"S/J","[Modal Slub 50-Cot 50] 100%"],[447,"S/J","[Cot Slub 90-Vis 10] 100%"],[448,"Micro Pique","Cotton 100%"],[449,"S/J","[Cot Slub 75-Modal 25] 100%"],[450,"French Terry","Org Cot 100%"],[451,"F/T","Org Cot 70% 24/S, Org Cot 30%"],[452,"Twill Tape","[Poly 60%-Cot 40%] 100%"],[453,"S/J","Org Cot 50%, [Org Cot 70-Vis 30] 50%"],[454,"S/J","Inj [Cot 90-Poly 10] 100%"],[455,"S/J","Inj [Cot 62-Poly 38] 100%"],[456,"S/J","inj [Cot 72-Poly 22-Vis 6] 100%"],[457,"S/J","[Org Cot 60-Poly 40] 41%, Org Cot 59%"],[458,"2X2 Flat knit Rib","[Cot 80-Poly 20] 65%, [Cot 60-Poly 40] 13.66%, Cotton 21.34%"],[459,"S/J","Cotton 50%, [Cot 95-Vis 5] 50%"],[460,"S/J","Inj[Cot 99-Vis 1] 100%"],[461,"Lycra S/J","[Org Cot 95-Vis 5] 69%, Org Cot 26%, Elasten 5%"],[462,"Lycra S/J","[Org Cot 99-Vis 1] 95%, Elasten 5%"],[463,"2X2 Flat knit Rib","Inj [Cot 75-Poly 25] 100%"],[464,"2X2 Flat knit Rib","Inj [Cot 80-Poly 20] 100%"],[465,"S/J","[Cot Slub 80-Poly 20] 100%"],[466,"F/T","[Cot 70-Vis 30] 70%, Cotton 30%"],[467,"S/J","[Cot 90-Vis 10] 85%, Cotton 15%"],[468,"1X1 RIB","[Cot 65-Poly 35] 100%"],[469,"2X2 RIB","[Cot 65-Poly 35] 100%"],[470,"Lycra S/J","[Cot 80-Poly 20] 95%, Elasten 5%"],[471,"Lycra S/J","[Cot 65-Poly 35] 95%, Elasten 5%"],[472,"Lycra S/J","[Cot 90-Vis 10] 95%, Elasten 5%"],[473,"Lycra T/F","[Cot 50-Poly 50] 95%, Elasten 5%"],[474,"Fleece","[Cot 60-Poly 40] 35% 26/S, [Cot 60-Poly 40] 35%, [Cot 80-Poly 20] 30%"],[475,"Lycra T/F","[Cot 60-Poly 40] 95%, Elasten 5%"],[476,"Lycra T/F","[Cot 65-Poly 35] 95%, Elasten 5%"],[477,"Lycra S/J","[Poly 65-Vis 35] 95%, Elasten 5%"],[478,"Lycra T/F","[Vis 60-Poly 40] 95%, Elasten 5%"],[479,"Lycra T/F","[Poly 65-Cot 35] 95%, Elasten 5%"],[480,"Lycra T/F","[Poly 60%-Vis 40%] 95%, Elasten 5%"],[481,"Lycra S/J","[Cot 50-Vis 50] 95%, Elasten 5%"],[482,"Lycra S/J","[Poly 60%-Vis 40%] 95%, Elasten 5%"],[483,"1X1 Ly Rib","[Cot 50-Poly 50] 95%, Elasten 5%"],[484,"2X2 Ly Rib","[Cot 50-Vis 50] 95%, Elasten 5%"],[485,"Ly Terry Unb","Inj[Cot 98-Vis 2] 57%, [Cot 95-Vis 5] 38%, Elasten 5%"],[486,"Lyc Micro Pique","[Cot 60-Poly 40] 95%, Elasten 5%"],[487,"1X1 Ly Rib","[Poly 60%-Vis 40%] 95%, Elasten 5%"],[488,"Lycra S/J","Melange 95%, Elasten 5%"],[489,"Terry Fleece Brushed","[Cot 90-Vis 10] 100%"],[490,"Pique","Inj [Cot 80-Poly 20] 100%"],[491,"2X2 Ly Rib","Viscose 95%, Elasten 5%"],[492,"Lycra Fleece","[Cot 70-Vis 30] 65% 34/S, [Cot 70-Vis 30] 30%, Elasten 5%"],[493,"S/J","[Cot 60-Poly 40] 71.5%, Cotton 28.5%"],[494,"S/J","[Cot 95-Vis 5] 50%, Cotton 50%"],[495,"Cross Fleece","[Cot 95-Vis 5] 100%"],[496,"Cross Fleece","[Cot 85-Vis 15] 100%"],[497,"4X2 Drp Ndl Intrlock","Cotton 100%"],[498,"Waffle","[Cot 50-Poly 50] 100%"],[499,"Fleece","[Cot 90-Poly 10] 100%"],[500,"S/J","[Cot Slub 50-Poly 50] 100%"],[501,"Terry Fleece Brushed","[Cot 90-Vis 10] 50% 24/S, [Cot 90-Vis 10] 50%"],[502,"Terry Fleece Brushed","Cotton 50% 24/S, Cotton 50%"],[503,"Terry Fleece Brushed","[Cot 95-Vis 5] 50% 24/S, [Cot 95-Vis 5] 50%"],[504,"Terry Fleece Brushed","[Cot 95-Vis 5] 75% 34/S, [Cot 95-Vis 5] 25%"],[505,"Terry Fleece Brushed","Cotton 75% 34/S, Cotton 25%"],[506,"Terry Fleece Brushed","[Cot 90-Vis 10] 75% 34/S, [Cot 90-Vis 10] 25%"],[507,"4X2 Lycra Rib","Cotton 95%, Elasten 5%"],[508,"Pique","Cotton 97.65%, [Cot 90-Vis 10] 2.35%"],[509,"S/J","Cotton 76%, Recycle 20%, Poly Neps 4%"],[510,"Lycra S/J","Cot Slub 95%, Elasten 5%"],[511,"2X2 Ly Rib","[Cot 60-Modal 40] 96%, Elasten 4%"],[512,"S/J","Linen 100%"],[513,"1X1 Ly Rib","[Cot 70-Recycle 30] 95%, Elasten 5%"],[514,"Waffle","[Cot 60-Poly 40] 100%"],[515,"Waffle","[Cot 55-Poly 45] 100%"],[516,"S/J","[Org Cot 70-Recycle 30] 100%"],[517,"S/J","[Org Cot Slub 80-Recycle 20] 100%"],[518,"Pique","[Org Cot 99-Vis 1] 100%"],[519,"S/J","[Org Cot 92, Vis 5, Poly Nep 3] 100%"],[520,"Twill Tape","[Cot 70-Vis 30] 100%"],[521,"Lycra S/J","[Org Cot 90-Vis 10] 95%, Elasten 5%"],[522,"Terry Fleece Brushed","[Cot 60-Poly 40] 75%, [Cot 80-Poly 20] 25%"],[523,"Terry Unbrush","Cotton 70% 30/S, Cotton 30%"],[524,"S/J","[Org Cot 96, Vis 2, Poly Nep 2] 100%"],[525,"Lycra Pique","Org Cot 95%, Elasten 5%"],[526,"1X1 Flat knit Rib","Org Cot 100%"],[527,"Fle Inside Br","[Cot 80-Poly 20] 60% 24/S, [Cot 80-Poly 20] 40%"],[528,"S/J","Org Cot 50%, [Org Cot 95-Vis 5] 50%"],[529,"S/J","Cotton 77%, [Cot 60-Poly 40] 23%"],[530,"S/J","[Cot 65-Vis 35] 100%"],[531,"S/J","[Poly 85%-Vis 15%] 100%"],[532,"Fleece","[Cot 70-Vis 30] 42% 26/S, [Cot 70-Vis 30] 36% 30/S, [Cot 70-Vis 30] 22%"],[533,"Fleece","[Cot 60-Poly 40] 42% 26/S, [Cot 60-Poly 40] 36% 30/S, [Cot 80-Poly 20] 22%"],[534,"1X1 Ly Rib","Inj [Cot 95-Poly 5] 95%, Elasten 5%"],[535,"Pique","Cotton 86%, Polyester 14%"],[536,"Pique","[Cot 98-Vis 2] 86%, Polyester 14%"],[537,"Fle Inside Br","Cotton 42% 26/S, Cotton 28% 30/S, Cotton 30%"],[538,"Fle Inside Br","[Cot 60-Poly 40] 42% 26/S, [Cot 60-Poly 40] 28% 30/S, [Cot 80-Poly 20] 30%"],[539,"Terry Unbrush","Cotton 42% 26/S, Cotton 28% 30/S, Cotton 30%"],[540,"Flat Knit","Org Cot 100%"],[541,"1X1 RIB","[Cot 60-Poly 40] 50%, Cotton 50%"],[542,"Twill Tape","[Cot 95-Vis 5] 100%"],[543,"F/T","[Cot 70-Vis 30] 70% 24/S, [Cot 70-Vis 30] 30% 20/S"],[544,"Fleece","[Cot 70-Vis 30] 70% 32/S, [Cot 70-Vis 30] 30%"],[545,"Fleece","[Org Cot 70-Vis 30] 70% 32/S, [Org Cot 70-Vis 30] 30%"],[546,"S/J","Cotton 50% 28/S, Cotton 50% 28/S [White]"],[547,"Lycra S/J","[Cot 70-Vis 30] 47.5%, Viscose 47.5%, Elasten 5%"],[548,"Fle Inside Br","[Cot 95-Vis 5] 42% 26/S, [Cot 95-Vis 5] 28% 30/S, Cotton 30%"],[549,"Lycra S/J","[Org Cot 70-Vis 30] 95%, Elasten 5%"],[550,"S/Lacost","Org Cot 100%"],[551,"Lycra S/Lacost","Org Cot 95%, Elasten 5%"],[552,"2X2 Ly Rib","[Cot 90-Vis 10] 95%, Elasten 5%"],[553,"Fle Inside Br","[Poly 65-Cot 35] 42% 26/S, [Poly 65-Cot 35] 28% 30/S, [Poly 65-Cot 35] 30% 20/S"],[554,"Terry Unbrush","[Poly 65-Cot 35] 42% 26/S, [Poly 65-Cot 35] 28% 30/S, [Poly 65-Cot 35] 30% 20/S"],[555,"Terry Fle Unbrush","[Cot 60-Poly 40] 70% 28/S, [Cot 60-Poly 40] 30%"],[556,"Terry Fleece Brushed","[Cot 60-Poly 40] 60%, [Cot 80-Poly 20] 40%"],[557,"Terry Fleece Brushed","[Cot 90-Vis 10] 60% 26/S, [Cot 90-Vis 10] 40%"],[558,"Terry Fleece Brushed","[Cot 95-Vis 5] 60% 26/S, [Cot 95-Vis 5] 40%"],[559,"1X1 Ly Flat knit Rib","Org Cot 95%, Elasten 5%"],[560,"S/J","[Org Cot 90-Poly Neps 10] 100%"],[561,"2X2 Ly Rib","[Poly 70%-Vis 30%] 95%, Elasten 5%"],[562,"S/J","Cotton 67%, [Cot 95-Vis 5] 33%"],[563,"Terry Fleece Brushed","[Cot 60-Poly 40] 60% 26/S, [Cot 60-Poly 40] 40%"],[564,"Terry Fleece Unbrushed","[Cot 95-Vis 5] 100%"],[565,"Terry Fleece Unbrushed","[Cot 90-Vis 10] 100%"],[566,"F/T","[Org Cot 95-Vis 5] 70%, Cotton 30%"],[567,"Interlock","Cotton 50%, [Cot 95-Vis 5] 50%"],[568,"Terry Unbrushed","[Cot 70-Vis 30] 95%, Elasten 5%"],[569,"Terry Fleece Brushed","[Cot 60-Poly 40] 30% 26/S, [Cot 60-Poly 40] 20%, [Cot 95-Vis 5] 30% 26/S, [Cot 95-Vis 5] 20%"],[570,"Flat Knit","Cotton 91%, Poly 9%"],[571,"Flat Knit","Cotton 87%, Poly 13%"],[572,"Flat Knit","Cotton 84%, Poly 16%"],[573,"Flat Knit","Cotton 75%, Poly 25%"],[574,"Flat Knit","Cotton 88%, Poly 12%"],[575,"1X1 Flat Knit Rib","Cotton 91%, Poly 9%"],[576,"1X1 Flat Knit Rib","Cotton 87%, Poly 13%"],[577,"1X1 Flat Knit Rib","Cotton 84%, Poly 16%"],[578,"1X1 Flat knit Rib","Cotton 75%, Poly 25%"],[579,"1X1 Flat Knit Rib","Cotton 88%, Poly 12%"],[580,"Lycra Pique","[Org Cot 99-Vis 1] 95%, Elasten 5%"],[581,"Lycra F/T","Cotton 95%, Elasten 5%"],[582,"Interlock","Org Cot 100%"],[583,"Interlock","[Org Cot 99-Vis 1] 100%"],[584,"Lycra Terry","[Cot 95-Vis 5] 95%, Elasten 5%"],[585,"Lycra Fleece","[Cot 95-Vis 5] 95%, Elasten 5%"],[586,"1X1 Rib","Org Cot Slub 100%"],[587,"Interlock","Org Cot Slub 100%"],[588,"1X1 Ly Rib","Org Cot Slub 95%, Elasten 5%"],[589,"2X2 Ly Rib","Org Cot Slub 95%, Elasten 5%"],[590,"Interlock","[Cot Slub 60-Poly 40] 100%"],[591,"Interlock","[Cot Slub 70-Vis 30] 100%"],[592,"1X1 Ly Rib","[Cot Slub 60-Poly 40] 95%, Elasten 5%"],[593,"2X2 Ly Rib","[Cot Slub 70-Vis 30] 95%, Elasten 5%"],[594,"2X2 Ly Rib","[Cot Slub 60-Poly 40] 95%, Elasten 5%"],[595,"1X1 Ly Rib","[Cot Slub 70-Vis 30] 95%, Elasten 5%"],[596,"Lycra F/T UnBrushed","Cotton 95%, Elasten 5%"],[597,"Terry Fleece UnBrushed","[Cot 60-Poly 40] 75% 34/S, [Cot 60-Poly 40] 25%"],[598,"Lycra Terry Unb","Cotton 97%, Elasten 3%"],[599,"Baricated Rib","Cotton 100%"],[600,"F/T","[Cot 60-Recycle Poly 40] 100%"],[601,"Fleece","[Cot 60-Recycle Poly 40] 100%"],[602,"Lycra F/T","[Cot 80-Poly 20] 95%, Elasten 5%"],[603,"Interlock","[Org Cot 95-Vis 5] 100%"],[604,"Pique","Siro[Cot 60-Poly 40] 100%"],[605,"Flat Knit","Siro[Cot 60-Poly 40] 100%"],[606,"Lycra S/J P.F","Cotton 95%, Elasten 5%"],[607,"Lyc Micro Pique","Cotton 95%, Elasten 5%"],[608,"Lyc Micro Pique","[Cot 85-Vis 15] 95%, Elasten 5%"],[609,"Flat Knit","[Cot 85-Vis 15] 100%"],[610,"S/J","[Org Cot 50-Vis Ecovero 50] 100%"],[611,"S/J","[Org Cot 96-Poly Neps 4] 100%"],[612,"Lycra Pique","[Cot 95-Vis 5] 95%, Elasten 5%"],[613,"Lycra Pique","[Org Cot 95-Vis 5] 95%, Elasten 5%"],[614,"S/J","Cotton 50%, [Cot 90-Vis 10] 50%"],[615,"4X3 Ly Rib","Cotton 95%, Elasten 5%"],[616,"Terry","[Cot 85-Poly 15] 100%"],[617,"1X1 Ly Rib","Cot Slub 95%, Elasten 5%"],[618,"Terry Fleece Unbrush","Cotton 60% 26/S, Cotton 40%"],[619,"Terry Fleece Unbrush","[Cot 60-Poly 40] 60% 26/S, [Cot 60-Poly 40] 40%"],[620,"Lycra Fleece","Org Cot 95%, Elasten 5%"],[621,"Lycra Fleece","[Org Cot 95-Vis 5] 95%, Elasten 5%"],[622,"S/J","Cotton 50%, [Poly 65-Cot 35] 50%"],[623,"Drawstring","[Cot 98-Vis 2] 100%"],[624,"2X2 RIB","Org Cot 100%"],[625,"Lycra S/J","Cotton 93%, Elasten 7%"],[626,"S/J","Cotton 52.63%, [Cot 95-Vis 5] 47.37%"],[627,"Lyc Micro Pique","[Cot 60-Poly 40] 95%, Elasten 5%"],[628,"1X1 Ly Flat knit Rib","Cotton 95%, Elasten 5%"],[629,"Lycra Terry Unbrush","[Cot 90-Vis 10] 95%, Elasten 5%"],[630,"S/J","[Poly 80-20 Cot] 100%"],[631,"S/J","[Cot 85-Poly 15] 100%"],[632,"F/T","Poly 80%, Cotton 20%"],[633,"Lyc Micro Pique","[Poly 65-Cot 35] 95%, Elasten 5%"],[634,"Flat Knit","[Poly 65-Cot 35] 100%"],[635,"S/J","[Org Cot Slub 70-Vis 30] 100%"],[636,"Terry Unbrush","[Cot 85-Vis 15] 100%"],[637,"4X3 Ly Rib","Org Cot 95%, Elasten 5%"],[638,"S/J","Org Cot 50%, [Org Cot 99-Vis 1] 50%"],[639,"S/J","[BCI Cot 96-Vis 2-Poly Nep 2] 100%"],[640,"Lycra Terry Unbrush","Cotton 95%, Elasten 5%"],[641,"Fleece Inside Brushed","[Cot 85-Vis 15] 75%, Cotton 25%"],[642,"Fle Inside Br","[Cot 90-Vis 10] 42% 26/S, [Cot 90-Vis 10] 28% 30/S, Cotton 30% 20/S"],[643,"Lycra S/J","Cotton 47.5%, [Cot 60-Poly 40] 47.5%, Elasten 5%"],[644,"Lycra S/J","[Cot 70-Vis 30] 47.5%, [Cot 60-Poly 40] 47.5%, Elasten 5%"],[645,"1X1 Ly Rib","Cotton 47.5%, [Cot 60-Poly 40] 47.5%, Elasten 5%"],[646,"1X1 Ly Rib","[Cot 70-Vis 30] 47.5%, [Cot 60-Poly 40] 47.5%, Elasten 5%"],[647,"Lycra S/J","[Cot 70-Vis 30] 47.5%, Cotton 47.5%, Elasten 5%"],[648,"1X1 Ly Rib","[Cot 70-Vis 30] 47.5%, Cotton 47.5%, Elasten 5%"],[649,"4X2 Rib","Cotton 100%"],[650,"Lycra S/J","Cotton 97%, Elasten 3%"],[651,"3X3 RIB","[Cot 60-Poly 40] 100%"],[652,"3X3 RIB","[Poly 65-Cot 35] 100%"],[653,"2X2 Ly Rib","Org Cot 97%, Elasten 3%"],[654,"Fle Inside Br","[Cot 90-Vis 10] 70% 30/S, [Cot 90-Vis 10] 30%"],[655,"Pointal Lyc Rib","[Poly 60%-Cot 40%] 96%, Elasten 4%"],[656,"Pointal Rib","Cotton 100%"],[657,"Lycra Fleece","[Vis 65-Poly 35] 95%, Elasten 5%"],[658,"1X1 Lyc Rib","[Vis 65-Poly 35] 95%, Elasten 5%"],[659,"2X2 Lyc Rib","[Vis 65-Poly 35] 95%, Elasten 5%"],[660,"S/J","Mock Twist[Cot 60-Poly 40] 100%"],[661,"S/J","[Org Cot 90-Recycle Polyester 10] 100%"],[662,"Interlock Peach Finish","Cotton 100%"],[663,"Lycra S/J","Cotton 92%, Elasten 8%"],[664,"1X1 Rib","[Cot 97-Vis 3] 100%"],[665,"1X1 Lycra Rib","[Cot 97-Vis 3] 95%, Elasten 5%"],[666,"Lycra F/T Brushed P.F.","Cotton 95%, Elasten 5%"],[667,"Lycra F/T Brushed P.F.","[Cot 60-Poly 40] 95%, Elasten 5%"],[668,"Lycra F/T","Cotton 92%, Elasten 8%"],[669,"S/J","[Org Cot 95-Vis 5] 50%, Org Cot 50%"],[670,"S/J","[Org Cot 95-Vis 5] 95%, Org Cot 5%"],[671,"Lycra Fleece","Cotton 92%, Elasten 8%"],[672,"Lycra T/F","[Cot 99-Vis 1] 95%, Elasten 5%"],[673,"Lycra Terry Unbrush","[Cot 99-Vis 1] 95%, Elasten 5%"],[674,"Fleece","Cotton 35% 26/S, Cotton 35% 28/S, Cotton 30%"],[675,"Drp Ndle Interlock","[Cot 85-Vis 15] 100%"],[676,"2X2 Ly Rib","Cotton 97%, Elasten 3%"],[677,"Lycra Fleece","Cotton 72% 32/S, Cotton 23%, Elasten 5%"],[678,"6X6 Rib","[Cot 60-Poly 40] 100%"],[679,"Lycra F/T","Org Cot 95%, Elasten 5%"],[680,"Flat Knit","[Cot 80-Poly 20] 100%"],[681,"Flat Knit","Polyester 80%, Cotton 20%"],[682,"Flat Knit","Polyester 70%, Cotton 30%"],[683,"S/J","[Cot 60-Poly 40] 67%, Cotton 33%"],[684,"S/J","[Cot 70-Vis 30] 67%, Cotton 33%"],[685,"Lycra S/J","Org Cot 77.5%, [Org Cot 95-Vis 5] 17.5%, Elasten 5%"],[686,"1X1 Flat knit Rib","Inj [Cot 80-Poly 20] 100%"],[687,"S/J Neps","[Cot 60-Poly 40] 100%"],[688,"Lycra S/J","Org Cot 73%, [Org Cot 95-Vis 5] 23%, Elasten 4%"],[689,"Lycra S/J","[Org Cot 90-Vis 10] 73%, Org Cot 23%, Elasten 4%"],[690,"Lycra S/J","Org Cot 83%, [Org Cot 90-Vis 10] 13%, Elasten 4%"],[691,"Lycra Fleece","Cotton 62% 32/S, Cotton 30%, Elasten 8%"],[692,"Flat Knit","Org Cot 50%, [Org Cot 95-Vis 5] 50%"],[693,"Terry Fleece","Org Cot 70% 24/S, Org Cot 30%"],[694,"Lycra Terry","Cotton 95%, Elasten 5%"],[695,"Lycra T/F","Cotton 95%, Elasten 5%"],[696,"2X2 Ly Rib","[Org Cot 50-Vis 50] 95%, Elasten 5%"],[697,"S/J","[Cot 95-Vis 5] 67%, [Cot 70-Vis 30] 33%"],[698,"Fleece Inside Br","[Cot 90-Vis 10] 70%, Cotton 30%"],[699,"1X1 Ly Rib","[Cot 80-Vis 20] 95%, Elasten 5%"],[700,"Lycra Rib","[Poly 55-Cot 45] 95%, Elasten 5%"],[701,"Fleece","[Poly 65-Cot 35] 35% 26/S, [Poly 65-Cot 35] 35% 28/S, [Poly 65-Cot 35] 30%"],[702,"S/J","[Cot 98-Vis 2] 67%, [Cot 70-Vis 30] 33%"],[703,"S/J","[Cot 80-Vis 20] 100%"],[704,"Terry Fleece","[Cot 80-Vis 20] 100%"],[705,"Terry Fleece","[Poly 65-Cot 35] 100%"],[706,"Waffle Pique","[Cot 90-Vis 10] 100%"],[707,"Drawstring","Cotton 100%"],[708,"Lycra S/J","[Org Cot 70-Recycle 30] 95%, Elasten 5%"],[709,"10X4 Ly Rib","Cotton 95%, Elasten 5%"],[710,"S/J","Poly 50%, Cotton 38%, Viscose 12%"],[711,"4X3 Ly Rib","Viscose 95%, Elasten 5%"],[712,"Fle Inside Br","Cotton 70% 30/S, Cotton 30%"],[713,"Drawstring","[Cot 95-Vis 5] 100%"],[714,"Terry Fleece","Cot Slub 100%"],[715,"5X2 Rib","Cotton 95%, Elasten 5%"],[716,"Lycra S/Lacost","Cotton 95%, Elasten 5%"],[717,"Lycra Fleece","Cotton 70% 32/S, Cotton 25%, Elasten 5%"],[718,"Drawstring","[Cot 60-Poly 40] 100%"],[719,"S/J","Cotton 67.5%, Polyester 32.5%"],[720,"Micro Pique","Org Cot 100%"],[721,"Fleece","Inj[Cot 93 - Poly 7] 45%, [Cot 60-Poly 40] 30%, Cotton 25%"],[722,"1X1 Ly Rib","[Cot 93-Poly 7] 95%, Elasten 5%"],[723,"2X2 Ly Rib","[Cot 85-Poly 15] 95%, Elasten 5%"],[724,"S/J","[BCI Cot 70-Recycle 30] 100%"],[725,"S/J","Org Cot IC2 100%"],[726,"Lycra S/J","Org Cot IC2 95%, Elasten 5%"],[727,"S/J","[Org Cot IC2 90-Vis 10] 100%"],[728,"S/J","[Org Cot IC2 95-Vis 5] 100%"],[729,"Lycra S/J","[Org Cot IC2 90-Vis 10] 95%, Elasten 5%"],[730,"Lycra S/J","[Org Cot IC2 95-Vis 5] 95%, Elasten 5%"],[731,"2X2 Ly Rib","[Cot 60-Recycle Poly 40] 95%, Elasten 5%"],[732,"S/J","[Cot 60-Recycle Poly 40] 100%"],[733,"S/J Fancy Knit Design","Cotton 100%"],[734,"S/J","[BCI Cot Slub 80-Recycle 20] 100%"],[735,"S/J","[Cot 50-Vis Ecovero 50] 100%"],[736,"1X1 Ly Rib","[Org Cot IC2 95-Vis 5] 95%, Elasten 5%"],[737,"1X1 Ly Rib","Org Cot IC2 95%, Elasten 5%"],[738,"Terry Fleece Brushed","[Cot 98-Vis 2] 75%, Cotton 25%"],[739,"Fleece","[Cot 60-Recycle 40] 70%, [Cot 80-Recycle 20] 30%"],[740,"2X2 Ly Rib","[Cot 60-Recycle 40] 95%, Elasten 5%"],[741,"F/T","[Cot 60-Recycle 40] 70% 24/S, [Cot 60-Recycle 40] 30%"],[742,"1X1 Ly Rib","[Cot 60-Recycle 40] 95%, Elasten 5%"],[743,"S/J","[Org Cot IC2 60-Poly 40] 100%"],[744,"Terry Unbrashed","[Cot 60-Recycle Poly 40] 100%"],[745,"Fleece Brushed","[Cot 60-Recycle Poly 40] 100%"],[746,"Lycra Pique","BCI Cot 95%, Elasten 5%"],[747,"S/J","[Poly 65-Cot Slub 35] 100%"],[748,"S/J","[BCI Cot 70-Recycle 30] 91.5%, Lurex 8.5%"],[749,"Lycra S/J","[BCI Cot 70-Recycle 30] 95%, Elasten 5%"],[750,"1X1 Ly Rib","[BCI Cot 70-Recycle 30] 95%, Elasten 5%"],[751,"Lycra Pique","Cotton 97%, Elasten 3%"],[752,"Terry Fleece Brushed","[Cot 98-Vis 2] 40%, Filament 35%, [Cot 80-Poly 20] 25%"],[753,"2X2 Ly Rib","Org Cot IC2 95%, Elasten 5%"],[754,"S/J","[Org Cot IC2 70-Vis 30] 100%"],[755,"Terry Fleece P/F Brushed","[Cot 99-Vis 1] 72%, Cotton 28%"],[756,"Terry Fleece Brushed","[Cot 99-Vis 1] 75%, Cotton 25%"],[757,"Terry Fleece Brushed","Cotton 75% 30/S, Cotton 25%"],[758,"Terry Fleece P/F Brushed","Cotton 72% 30/S, Cotton 28%"],[759,"1X1 Lycra Rib","[Org Cot 60-Poly 40] 95%, Elasten 5%"],[760,"1X1 Lycra Rib","BCI Cot Slub 95%, Elasten 5%"],[761,"S/J","Cotton 50%, Cot Slub 50%"],[762,"1X1 Flat Knit Rib","[Cot 50-Vis 50] 100%"],[763,"Lycra Pique","[Cot 60-Poly 40] 95%, Elasten 5%"],[764,"Terry Unbrushed","[Cot 60-Recycle Poly 40] 70%, [Cot 80-Recycle Poly 20] 30%"],[765,"Waffle Rib","Cotton 100%"],[766,"French Terry","Cotton 100%"],[767,"S/J","[Poly 65-Vis 35] 100%"],[768,"Fleece","[Org Cot 60-Poly 40] 70%, [Org Cot 80-Poly 20] 30%"],[769,"2X2 Ly Rib","[Org Cot 60-Poly 40] 95%, Elasten 5%"],[770,"Lycra S/J","Org Cot IC2 47.5%, [Org Cot IC2 95-Vis 5] 47.5%, Elasten 5%"],[771,"Lycra S/J","Polyester 92%, Elasten 8%"],[772,"F/T","Org Cot IC2 70% 24/S, Org Cot IC2 30%"],[773,"1X1 Ly Rib","[Cot 65-Poly 35] 95%, Elasten 5%"],[774,"S/J","[BCI Cot 65-Recycle 30-Vis 5] 100%"],[775,"Fleece","Org Cot IC2 70% 32/S, Org Cot IC2 30%"],[776,"Terry Unbrush","BCI Cot 55%, Recycle Cot 30%, Polyester 15%"],[777,"Lycra S/J","[Cot 99-Vis 1] 96%, Elasten 4%"],[778,"Flat Knit","BCI Cot 98%, Polyester 2%"],[779,"Fleece","[Org Cot IC2 95-Vis 5] 70%, Org Cot IC2 30%"],[780,"2X2 Ly Rib","[Org Cot IC2 95-Vis 5] 95%, Elasten 5%"],[781,"Flat Knit","BCI Cot 92%, Polyester 8%"],[782,"S/J","[Org Cot Slub 95-Vis 5] 100%"],[783,"S/J","[BCI Cot 90-Poly Neps 10] 100%"],[784,"Waffle","Cotton 100%"],[785,"Pique","[BCI Cot 99-Vis 1] 100%"],[786,"S/J","[Cot 70-Vis 30] 66%, Cotton 34%"],[787,"S/J","[BCI Cot 69-Recycle 30-Vis 1] 100%"],[788,"Terry Fleece","Cotton 60% 24/S, Cotton 40%"],[789,"Terry Fleece Brushed","[Cot 80-Poly 20] 50% 30/S, [Cot 80-Poly 20] 25% 16/S, Polyester 25%"],[790,"2X2 RIB","Org Cot IC2 100%"],[791,"1X1 Ly Rib","[Org Cot IC2 70-Vis 30] 95%, Elasten 5%"],[792,"Terry Unbrush","Inj [Cot 75-Poly 25] 100%"],[793,"F/T","[Cot 95-Vis 5] 70% 24/S, [Cot 95-Vis 5] 30%"],[794,"S/J","Org Cot IC2 Slub 100%"],[795,"1X1 Ly Rib","Org Cot IC2 Slub 95%, Elasten 5%"],[796,"Flat Knit","Cot Cmia 92%, Polyester 8%"],[797,"3X2 Ly Rib","Cotton 95%, Elasten 5%"],[798,"1X1 Flat knit Lycra Rib","BCI Cot 95%, Elasten 5%"],[799,"Lycra S/J","[Cot 65-Poly 35] 97%, Elasten 3%"],[800,"Fleece","Org Cot 70% 28/S, Org Cot 30%"],[801,"Fleece","Org Cot 70% 30/S, Org Cot 30%"],[802,"Terry Fleece","Org Cot 70% 28/S, Org Cot 30%"],[803,"Terry Fleece","Org Cot 70% 30/S, Org Cot 30%"],[804,"Lycra Fleece","[Cot 60-Poly 40] 70% 32/S, [Cot 60-Poly 40] 25%, Elasten 5%"],[805,"S/J","[BCI Cot 90-Vis 10] 100%"],[806,"1X1 Rib","[BCI Cot 90-Vis 10] 100%"],[807,"1X1 Ly Rib","[BCI Cot 90-Vis 10] 95%, Elasten 5%"],[808,"S/J","[BCI Cot 70-Recycle 20-Vis 10] 100%"],[809,"Lycra Terry Fleece Brushed P.F","Cot Cmia 95%, Elasten 5%"],[810,"Lycra Terry Fleece Brushed P.F","Cotton 95%, Elasten 5%"],[811,"Flat Knit","Cotton 80%, Polyester 20%"],[812,"Lycra T/F","[BCI Cot 65-Recycle 35] 95%, Elasten 5%"],[813,"Lycra T/F","[BCI Cot 70-Recycle 30] 95%, Elasten 5%"],[814,"S/Lacost","BCI Cot 100%"],[815,"S/J","[BCI Cot 60-Recycle 30-Vis 10] 100%"],[816,"Drawstring","[Cot 80-Poly 20] 100%"],[817,"Terry Fleece Unbrushed","Cotton 75% 30/S, Cotton 25%"],[818,"S/J","[BCI Cot 60-Poly 40] 100%"],[819,"1X1 Rib","[BCI Cot 60-Poly 40] 100%"],[820,"1X1 Ly Rib","[BCI Cot 60-Poly 40] 95%, Elasten 5%"],[821,"Flat Knit","[Cot 98-Vis 2] 100%"],[822,"Lycra S/J","[BCI Cot 69-Recycle 30-Vis 1] 95%, Elasten 5%"],[823,"1X1 RIB","[Cot 98-Vis 2] 75%, Cotton 25%"],[824,"Interlock Inside Lt. Brush","Cotton 100%"],[825,"Interlock Inside Lt. Brush","[Cot 90-Vis 10] 100%"],[826,"2x2 Ly Rib","[BCI Cot 70-Recycle 30] 95%, Elasten 5%"],[827,"Flat Knit","Org Cot 92%, Polyester 8%"],[828,"S/J Peach Finish","Cotton 100%"],[829,"1X1 Ly Rib","[Cot 85-Vis 15] 78%, Cotton 17%, Elasten 5%"],[830,"1X1 Ly Rib","[Cot 60-Poly 40] 78%, Cotton 17%, Elasten 5%"],[831,"Fle Inside Br Out Sde P. F","Cotton 100%"],[832,"Terry Unbrush Out P.F","Cotton 100%"],[833,"Fle Inside Br","[Cot 80-Poly 20] 74% 34/S, [Cot 80-Poly 20] 26%"],[834,"Twill Tape","[Cot 80-Poly 20] 100%"],[835,"Woven","[Vis 60-Cot 40] 100%"],[836,"Lycra S/J","Polyester 90%, Elasten 10%"],[837,"Fleece","Recycle Cot 50%, Cotton 30%, Recycle Polyester 20%"],[838,"Lycra S/J","BCI Cot 73%, [BCI Cot 95-Vis 5] 23%, Elasten 4%"],[839,"Lycra S/J","[BCI Cot 90-Vis 10] 73%, BCI Cot 23%, Elasten 4%"],[840,"Lycra Fleece","Cotton 78%, Polyester 18%, Elasten 4%"],[841,"Fleece","Cotton 50%, Recycle Cot 28%, Polyester 22%"],[842,"Lycra S/J","Org Cot 75%, Elasten 25%"],[843,"1X1 Ly Rib","Cotton 85%, Elasten 15%"],[844,"Lycra F/T","Cotton 50%, Lyocell [Tencel] 47%, Elasten 3%"],[845,"Fleece","[Org Cot 60-Recycle Poly 40] 70%, [Org Cot 80-Recycle Poly 20] 30%"],[846,"Fleece","Cotton 79%, Recycle Polyester 16%, Viscose 5%"],[847,"Lycra S/J","[Cot 95-Vis 5] 97%, Elasten 3%"],[848,"F/T Inside Brush","[Cot 50-Modal 50] 100%"],[849,"Lycra S/J","[BCI Cot 95-Vis 5] 73%, Recycle 23%, Elasten 4%"],[850,"Lycra S/J","[BCI Cot 90-Vis 10] 73%, Recycle 23%, Elasten 4%"],[851,"Lycra S/J","[BCI Cot 60-Recycle 30-Vis 10] 73%, [BCI Cot 70-Recycle 30] 23%, Elasten 4%"],[852,"Lycra S/J","[BCI Cot 69-Recycle 30-Vis 1] 73%, [BCI Cot 70-Recycle 30] 23%, Elasten 4%"],[853,"Lycra S/J","[BCI Cot 65-Recycle 30-Vis 5] 73%, [BCI Cot 70-Recycle 30] 23%, Elasten 4%"],[854,"Lycra S/J","[BCI Cot 70-Recycle 30] 73%, [BCI Cot 65-Recycle 30-Vis 5] 23%, Elasten 4%"],[855,"Fleece","[Cot 99-Vis 1] 70%, Cotton 30%"],[856,"Fleece","[Poly 58-Cot 42] 70%, Cotton 30%"],[857,"1X1 RIB","Inj [Cot 85-Poly 15] 100%"],[858,"1X1 RIB","Inj [Cot 85-Vis 15] 100%"],[859,"Waffle Pique","Cotton 100%"],[860,"Lyc Micro Pique","[Cot 95-Vis 5] 95%, Elasten 5%"],[861,"S/J","[Vis 50-Poly 50] 100%"],[862,"Lycra Pique","[Cot 90-Vis 10] 95%, Elasten 5%"],[863,"Fleece Unbrushed","[Cot 85-Vis 15] 75% 30/S, [Cot 85-Vis 15] 25%"],[864,"French Terry","[Cot 80-Poly 20] 100%"],[865,"1X1 Lycra Rib","Inj [Cot 85-Poly 15] 95%, Elasten 5%"],[866,"Terry","Cotton 100%"],[867,"Lycra Terry Fleece","Cotton 95%, Elasten 5%"],[868,"Flat Knit","[BCI Cot 60-Poly 40] 92%, Polyester 8%"],[869,"S/J","[Ocs Cot 50-Vis 50] 100%"],[870,"1X1 Ly Rib","Inj [Cot 85-Vis 15] 95%, Elasten 5%"],[871,"Pique","Cot Pima 100%"],[872,"Terry Unbrush","BCI Cot 100%"],[873,"Lycra Terry Unbrush","BCI Cot 95%, Elasten 5%"],[874,"French Terry","BCI Cot 60% 24/S, BCI Cot 40%"],[875,"S/J","Modal 100%"],[876,"1X1 RIB","Modal 100%"],[877,"1X1 Rib","[Org Cot 90-Vis 10] 100%"],[878,"S/Lacost","Cotton 100%"],[879,"Fleece","Cotton 70%, Filament 30%"],[880,"S/J","[US Cot 50%-REC Cot 20%-REC Poly 30%] 100%"],[881,"2X2 Ly Rib","Cotton 58%, Polyester 39%, Elasten 3%"],[882,"S/J","[Tencel 50-Cotton 50] 100%"],[883,"S/J Jacquard","Cotton 73%, Polyester 22%, Viscose 5%"],[884,"Ottoman Lyc Rib","Cotton 85%, Polyester 11%, Elasten 4%"],[885,"Terry","Siro[BCI Cot 70-Poly 30] 100%"],[886,"Twill Lyc Knit Denim","BCI Cot 68%, Polyester 27%, Elasten 5%"],[887,"Ottoman","BCI Cot 100%"],[888,"Crinkle Lyc S/J","Cotton 90%, Polyester 7%, Elasten 3%"],[889,"Interlock Pique","Cotton 100%"],[890,"3X1 Ly Rib","Cotton 95%, Elasten 5%"],[891,"Interlock","[Cot 70-Poly 30] 100%"],[892,"Fleece","[US Cot 50%-REC Cot 20%-REC Poly 30%] 100%"],[893,"Ottoman Rib","[Cot 60-Poly 40] 100%"],[894,"Interlock","[Cot 50-Modal 50] 100%"],[895,"Dble Face Interlock","[Cot 80-Poly 20] 100%"],[896,"S/J","[Cot 80-Linen 20] 100%"],[897,"Lycra S/J","[US Cot 50%-REC Cot 20%-REC Poly 30%] 95%, Elasten 5%"],[898,"Slub S/J","[US Cot 50%-REC Cot 20%-REC Poly 30%] 100%"],[899,"Slub S/J","[Cot 50-Modal 50] 100%"],[900,"S/J","Polyester 100%"],[901,"1x1 Rib","[Cot 80-Linen 20] 100%"],[902,"Fleece Unbrush","[Org Cot 85-Vis 15] 70%, Org Cot 30%"],[903,"Lyc Micro Pique","Cotton 56%, Filament 39%, Elasten 5%"],[904,"Terry Unbrush","[Cot 85-Vis 15] 80%, Polyester 20%"],[905,"Fleece Unbrush","Org Cot 70% 30/S, Org Cot 30%"],[906,"1x1 Lycra Rib","[Org Cot 85-Vis 15] 95%, Elasten 5%"],[907,"Interlock Pique","[Cot 85-Poly 15] 100%"],[908,"Terry Unbrush","Cotton 62% 26/S, Cotton 38% 20/S"],[909,"Loose knitting","Cotton 100%"],[910,"Twill Fabric","Cotton 100%"],[911,"Lycra S/J","[Recycle Poly 60-Vis 40] 95%, Elasten 5%"],[912,"Terry Unbrush Naps","Cotton 99%, Polyester 1%"],[913,"2X2 Ly Rib Naps","Cotton 95%, Elasten 5%"],[914,"2X2 Lycra Rib","Viscose 90%, Polyester 7%, Elasten 3%"],[915,"Lycra Terry","Modal 48%, Cotton 47%, Elasten 5%"],[916,"Pique","Cot Slub 100%"],[917,"Lycra Fleece","Cotton 93%, Polyester 6%, Elasten 1%"],[918,"Lycra S/J","Cotton 93%, Polyester 6%, Elasten 1%"],[919,"French Terry","[US Cot 50%-REC Cot 20%-REC Poly 30%] 100%"],[920,"S/J","[Cot 50-Rcycle Cot 20-Rcycle Poly 30] 100%"],[921,"S/J","[BCI Cot 80-Rcycle Cot Slub 20] 100%"],[922,"S/J","[Linen 55-cotton 45] 100%"],[923,"Flat Knit","[Linen 55-cotton 45] 100%"],[924,"2x1 Ly Rib","Cotton 98%, Elasten 2%"],[925,"Terry Towal","[Cot 87-Poly 13] 100%"],[926,"Waffle Rib","[Cot 60-Poly 40] 100%"],[927,"Lycra S/J","Modal 95%, Elasten 5%"],[928,"Waffle Rib","[Cot 95-Vis 5] 100%"],[929,"Interlock Pique","[Cot 60-Poly 40] 100%"],[930,"terry fleece brush","[Cot 80-Poly 20] 51% 30/S, [Cot 80-Poly 20] 35%, Filament 14% 75D/72F"],[931,"terry fleece brush","[Cot 60-Poly 40] 52%, [Cot 80-Poly 20] 34%, Filament 14%"],[932,"terry fleece brush","[Cot 60-Poly 40] 49%, [Cot 80-Poly 20] 37%, Filament 14%"],[933,"S/J","[Org Cot 50-Modal 50] 100%"],[934,"2x2 lycra rib","[US Cot 50%-REC Cot 20%-REC Poly 30%] 95%, Elasten 5%"],[935,"lycra fleece","Cotton 90%, Elasten 10%"],[936,"S/J","[US Cot Slub 50%-REC Cot 20%-REC Poly 30%] 100%"],[937,"fleece","Cotton 70% 28/S, Cotton 30%"],[938,"twill tape","Polyester 100%"],[939,"S/J","[Poly 65-BCI Cot 35] 100%"],[940,"Tery Fle. Insid Br. Outsid P. F","Cotton 70% 30/S, Cotton 30%"],[941,"lycra s/j","Cotton 57%, Poly 38%, Elasten 5%"],[942,"interlock","Polyester 100%"],[943,"S/J","[BCI Cot 60-Recycle Poly 40] 100%"],[944,"2x2 lycra rib","Cotton 98%, Elasten 2%"],[945,"lycra fleece","[Poly 65-Cot 35] 49% 30/S, [Poly 65-Cot 35] 48%, Elasten 3%"],[946,"fleece","[Poly 65-Cot 35] 50% 30/S, [Poly 65-Cot 35] 50%"],[947,"lycra fleece","[Poly 65-Cot 35] 97%, Elasten 3%"],[948,"1x1 lyc rib","[US Cot Slub 50%-REC Cot 20%-REC Poly 30%] 95%, Elasten 5%"],[949,"fleece","Cotton 75% 32/S, Cotton 25%"],[950,"fleece","[Cot 80-Poly 20] 75% 34/S, [Cot 80-Poly 20] 25%"],[951,"1x1 ly rib","[US Cot 50%-REC Cot 20%-REC Poly 30%] 95%, Elasten 5%"],[952,"pique","US Cot 50%, Recycle Cot 20%, Recycle Polyester 30%"],[953,"S/J","[Cot 70-Linen 30] 100%"],[954,"pique","[Org Cot 70-Vis 30] 100%"],[955,"flat knit","[Cot 90-Vis 10] 100%"],[956,"Inject F/T","[Cot 75-Poly 25] 50%, [Cot 60-Poly 40] 35%, Cotton 15%"],[957,"pique","Org Cot IC2 100%"],[958,"Double Fetch Interlock","[Cot 50-Poly 50] 100%"],[959,"1x1 lycra rib","[Cot 50-Poly 50] 95%, Elasten 5%"],[960,"S/J","Mercerized Cotton 100%"],[961,"1x1 rib","Mercerized Cotton 100%"],[962,"flat knit","Viscose 100%"],[963,"flat knit","Polyester 100%"],[964,"2x2 lyc rib","Org Cot 98%, Elasten 2%"],[965,"f/t","[Org Cot 70-Vis 30] 70% 24/S, [Org Cot 70-Vis 30] 30%"],[966,"S/J","[BCI Cot 75-Recycle Cot 25] 100%"],[967,"S/J","[Poly 60-Vis 40] 100%"],[968,"slub s/j","Mercerized Cotton 100%"],[969,"1x1 flat knit rib","[Cot 70-Vis 30] 100%"],[970,"terry unbrashed","Cotton 64% 26/S, Cotton 36%"],[971,"terry unbrashed","Org Cot 64% 26/S, Org Cot 36%"],[972,"fleece","Recycle Poly 50%, Recycle Org Cot 50%"],[973,"1x1 ly rib","[Recycle Poly 50-Recycle Org Cot 50] 95%, Elasten 5%"],[974,"S/J","[Recycle Poly 50-Recycle Org Cot 50] 100%"],[975,"terry","[US COT 50-RECYCLE COT SLUB 20-REC POLY 30] 100%"],[976,"Diagonal Terry","100% BCI Ctn Combed 62%, 100% BCI Ctn Combed 38%"],[977,"S/J","Viscose 95%, Spandex 5%"],[978,"crinkle lyc s/j","[Recycle Ctn 30-BCI Ctn 70] 93%, Poly 5%, Elasten 2%"],[979,"Tharmal","Cotton 100%"],[980,"S/J","Polyamide 85%, Elasten 15%"],[981,"1x1 ly rib","Cotton 97%, Elasten 3%"],[982,"2x2 ly rib","Cotton 96%, Elasten 4%"],[983,"1x1 ly rib","Cotton 96%, Elasten 4%"],[984,"1x1 ly rib","[Cot 60-Poly 40] 96%, Elasten 4%"],[985,"2x2 lyc rib","[Cot 60-Poly 40] 96%, Elasten 4%"],[986,"2x1 ly rib","Cotton 80%, Poly 20%"],[987,"1x1 rib","Cotton 55%, Viscose 45%"],[988,"Lycra Terry W/O Brush","Cotton 95%, Elasten 5%"],[989,"french terry","Cotton 69%, Polyester 31%"],[990,"2x2 lycra rib","Cotton 50%, Polyester 45%, Elasten 5%"],[991,"terry","Cotton 95%, Elasten 5%"],[992,"flat knit","Cotton 95%, Viscose 5%"],[993,"5X8 Lycra Rib","Cotton 95%, Elasten 5%"],[994,"S/J","[Cot 90-Vis 10] 95%, Elasten 5%"],[995,"fleece","[Cot 90-Vis 10] 80%, Poly 20%"],[996,"lycra s/j","Polyester 85%, Elasten 15%"],[997,"fleece","[Poly 65-Cot 35] 48% 34/S, Polyester 14%, [Cot 60-Poly 40] 38%"],[998,"2x1 ly rib","[Poly 60%-Cot 40%] 98%, Elasten 2%"],[999,"lycra terry","[BCI Cot 70-Recycle Poly30] 95%, Elasten 5%"],[1000,"1x1 lycra rib","[Org Cot 60-Recycle Poly 40] 95%, Elasten 5%"],[1001,"Interlock Box Design","Cotton 60%, Polyester 40%"],[1002,"lycra fleece","[Vis 60-Recycle Poly 40] 95%, Elasten 5%"],[1003,"lycra s/j","[Vis 60-Recycle Poly 40] 95%, Elasten 5%"],[1004,"fleece","Cotton 60% 30/S, Cotton 25% 20/S, Filament 15% 75/D"],[1005,"terry","Cotton 60% 30/S, Cotton 25% 20/S, Filament 15% 75/D"],[1006,"Lycra-Interlock","[Cot 80-Poly 20] 97%, Elasten 3%"],[1007,"Interlock Box Design","Cotton 65%, Polyester 35%"],[1008,"Interlock Box Design","[Cot 65-Poly 35] 95%, Viscose 5%"],[1009,"pique","Polyester 100%"],[1010,"Interlock Box Design","[Cot 95-Vis 5] 65%, Polyester 35%"],[1011,"2x2 flat knit rib","Org Cot 100%"],[1012,"twill tape","Org Cot 70%, Viscose 30%"],[1013,"2x2 flat knit rib","[Org Cot 70-Vis 30] 86%, Org Cot 14%"],[1014,"Flat Knit Rib","[US COT 50-RECYCLE COT SLUB 20-REC POLY 30] 100%"],[1015,"pique","[US Cot 50%-REC Cot 20%-REC Poly 30%] 100%"],[1016,"Flat Knit Rib","[US Cot 50%-REC Cot 20%-REC Poly 30%] 100%"],[1017,"S/J","[BCI Cot 70-Recycle 30] 90%, Lurex 10%"],[1018,"flat knit","[US Cot 50%-REC Cot 20%-REC Poly 30%] 92%, Polyester 8%"],[1019,"1x1 ly rib","[BCI cot 69%, recycle cot30%, viscose 1%] 95%, Elasten 5%"],[1020,"lycra fleece","[Cot 99-Vis 1] 95%, Elasten 5%"],[1021,"1x1 lycra rib","[Cot 99-Vis 1] 95%, Elasten 5%"],[1022,"S/J","[Cot 99-Vis 1] 95%, Elasten 5%"],[1023,"2x2 lycra rib","BCI Cot Slub 95%, Elasten 5%"],[1024,"flat knit","[Cot 50-Poly 50] 100%"],[1025,"3x3 rib","Org Cot 100%"],[1026,"7x3 Rib","Cotton 100%"],[1027,"Diagonal Terry","Cotton 40%, [Cot 80-Poly 20] 47%, Filament 13%"],[1028,"2x1 Rib","Cotton 100%"],[1029,"2x1 Rib","[Cot 95-Vis 5] 100%"],[1030,"S/J","Cotton 97%, Elasten 3%"],[1031,"S/J","Viscose 96%, Elasten 4%"],[1032,"french terry","[BCI Cot 80-Poly 20] 100%"],[1033,"lycra terry","[US Cot 50%-REC Cot 20%-REC Poly 30%] 95%, Elasten 5%"],[1034,"interlock","[Modal 63-Poly 37] 100%"],[1035,"flat knit","Cotton 90%, [Cot 60-Poly 40] 10%"],[1036,"S/J","Viscose 97%, Elasten 3%"],[1037,"2x1 ly rib","Cot Slub 95%, Elasten 5%"],[1038,"S/J","Cotton 98%, Elasten 2%"],[1039,"S/J","[Cot 50-Modal 50] 94%, Elasten 6%"],[1040,"CRINKEL LYCRA S/J","Org Cot 93%, Polyester 5%, Elasten 2%"],[1041,"flat knit","Cot Slub 100%"],[1042,"fleece","Polyester 100%"],[1043,"terry","[BCI Cot 70-Recycle Poly30] 95%, Elasten 5%"],[1044,"terry unbrush","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 100%"],[1045,"pique","Cotton 98%, Elasten 2%"],[1046,"terry unbrush","[US Cot 50%-REC Cot 20%-REC Poly 30%] 45% 34/S, [US Cot 50%-REC Cot 20%-REC Poly 30%] 40% 12/S, Polyester 15%"],[1047,"terry","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 45% 34/S, [US Cot 50%-REC Cot 20%-REC Poly 30%] 40%, Polyester 15% 100D/72F"],[1048,"3x3 ly rib","[Cot 60-Poly 40] 95%, Elasten 5%"],[1049,"S/J","[Cot 85-Vis 15] 95%, Elasten 5%"],[1050,"Denim Knit","[Cot 70-Poly 30] 95%, Elasten 5%"],[1051,"pique","[Org Cot 60-Poly 40] 100%"],[1052,"Flat Knit Rib","[Org Cot 60-Poly 40] 100%"],[1053,"Flat Knit Rib","[Poly 65-Org Cot 35] 100%"],[1054,"pique","[Poly 65-Org Cot 35] 100%"],[1055,"Diagonal Terry","Cotton 100%"],[1056,"CRINKEL LYCRA S/J","[Cot 94-Poly 4] 98%, Elasten 2%"],[1057,"CRINKEL S/J","Cotton 94%, Poly 6%"],[1058,"S/J","[Cot 55-Vis 45] 100%"],[1059,"lycra s/j","Viscose 97%, Elasten 3%"],[1060,"terry fleece brush","Cotton 48% 30/S, [Cot 80-Poly 20] 38% 16/S, Filament 14% 75D/72F"],[1061,"2x1 ly rib","[Cot 80-Poly 20] 95%, Elasten 5%"],[1062,"2x2 ly rib","[Cot 60-Poly 40] 96%, Elasten 4%"],[1063,"lycra fleece","BCI Cot 95%, Elasten 5%"],[1064,"fleece","BCI Cot 100%"],[1065,"fleece","[US Cot 50%-REC Cot 20%-REC Poly 30%] 42% 34/S, [US Cot 50%-REC Cot 20%-REC Poly 30%] 44%, Filament 14%"],[1066,"fleece","BCI Cot 76% 30/S, BCI Cot 24%"],[1067,"Lycra Terry Brush","Cotton 95%, Elasten 5%"],[1068,"terry fleece unbrushed","Cotton 48%, [Cot 80-Poly 20] 38%, Filament 14%"],[1069,"Seer Sucker","[BCI Cot 70-Recycle Cot 30] 100%"],[1070,"2x1 ly rib","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 95%, Elasten 5%"],[1071,"Interlock[outside peach inside Brush]","Cotton 100%"],[1072,"1x1 lycra rib","[BCI Cot 65-Recycle 30-Viscose 5] 95%, Elasten 5%"],[1073,"1x1 rib p.f","Cot Marl 100%"],[1074,"2x2 ly rib","[Poly 65-Org Cot 35] 95%, Elasten 5%"],[1075,"1X1 RIB Inside Brush","Cotton 100%"],[1076,"1X1 RIB Inside Brush","Cot Marl 100%"],[1077,"terry unbrush","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 45% 34/S, Poly 15%, [US Cot 50-Recycle Cot 20-Recycle Poly 30] 40%"],[1078,"fleece","BCI Cot 70% 30/S, BCI Cot 30%"],[1079,"fleece","BCI Cot 77% 30/S, BCI Cot 23% 20/S"],[1080,"f/t","[Cot 60-Recycle 40] 100%"],[1081,"1x1 lycra rib","Cotton 77%, Cot Marl 18%, Elasten 5%"],[1082,"1x1 lycra rib","Cot Marl 77%, Cotton 18%, Elasten 5%"],[1083,"lycra fleece","Cotton 72%, Cotton 23%, Elasten 5%"],[1084,"1x1 ly rib","Org Cot 92%, Elasten 8%"],[1085,"1x1 Ly Rib","[Cot Slub 95- Vis 5] 95%, Elasten 5%"],[1086,"Flat Knit Rib","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 80%, Polyester 20%"],[1087,"Flat Knit Rib","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 75%, Polyester 25%"],[1088,"Flat Knit Rib","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 70%, Polyester 30%"],[1089,"Flat Knit Rib","Polyester 80%, [US Cot 50-Recycle Cot 20-Recycle Poly 30] 20%"],[1090,"S/J","Viscose 85%, Lurex 10%, Elasten 5%"],[1091,"1x1 flat knit rib","[Org Cot 70-Vis 30] 100%"],[1092,"fleece","Cotton 72%, Polyester 22%, Viscose 6%"],[1093,"fleece inside brushed","Cotton 50%, Polyester 36%, Filament 14%"],[1094,"2x1 ly rib","[Cot 60-Poly 40] 95%, Elasten 5%"],[1095,"terry unbrushed","Cotton 70%, Polyester 30%"],[1096,"fleece brushed","Cotton 70%, Polyester 30%"],[1097,"french terry","Cotton 70%, Recycle Cot 30%"],[1098,"2x2 lyc rib","[Cot 90-Vis 10] 95%, Elasten 5%"],[1099,"Lycra-Interlock","Cotton 90%, Elasten 10%"],[1100,"waffle rib","[Cot 90-Vis 10] 100%"],[1101,"1x1 rib","[Cot 55-Vis 45] 100%"],[1102,"S/J","[Poly 98-Elastane 2] 100%"],[1103,"Crape Jersey","[Poly 98-Elastane 2] 100%"],[1104,"2x1 ly rib","[Cot 95-Vis 5] 85%, Lurex 10%, Elasten 5%"],[1105,"2x1 ly rib","[BCI Cot 60-Recycle 30-Vis 10] 90%, Lurex 10%"],[1106,"2x1 ly rib","[Bci Ctn 60-Rec Poly 35-Elastane 5] 90%, Lurex 10%"],[1107,"interlock","[Org Cot 60-Poly 40] 100% Organic CVC"],[1108,"interlock","[Org Cot 70-Vis 30] 100% Organic Melange"],[1109,"terry unbrush","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 42% 34/S, [US Cot 50-Recycle Cot 20-Recycle Poly 30] 44%, Poly 14%"],[1110,"1x1 flat knit rib","[Org Cot 60-Poly 40] 100%"],[1111,"fleece inside br","[Cot 80-Poly 20] 50% 30/S, [Cot 80-Poly 20] 36% 16/S, Filament 14%"],[1112,"terry towal","Cotton 80%, Polyester 20%"],[1113,"terry towal","Cotton 90%, Viscose 10%"],[1114,"Teddy Fleece","Polyester 100%"],[1115,"Polar Fleece","Polyester 100%"],[1116,"Hacci Jersey","[Poly 87- Vis 9] 96%, Elasten 4%"],[1117,"Hacci Jersey","[Poly 90-Vis 10] 95%, Elasten 5%"],[1118,"2x2 rib","[BCI Cot 70-Recycle Cot 30] 100%"],[1119,"lycra terry","[Cot 60-Poly 40] 73% 34/S, [Cot 60-Poly 40] 22%, Elasten 5%"],[1120,"fleece","[Cot 60-Poly 40] 76% 34/S CVC, [Cot 60-Poly 40] 24% 20/S CVC"],[1121,"terry","[Poly 65-Cot 35] 73% 34/S, [Poly 65-Cot 35] 22%, Elasten 5%"],[1122,"fleece","[Poly 65-Cot 35] 76% 34/S PC, [Poly 65-Cot 35] 24% 20/S PC"],[1123,"french terry","[Cot Slub 60-Poly 40] 100%"],[1124,"1x1 rib","Cotton 50%, Polyester 50%"],[1125,"2x1 ly rib","[Cot 50-Rec Poly 50] 96%, Elasten 4%"],[1126,"1x1 rib","[Cot 70-Recycle 30] 100%"],[1127,"1x1 rib","[Cot 70- Recycle Cot 30] 100%"],[1128,"Twill Terry","Cotton 100%"],[1129,"Twill Terry","[Cot 60-Poly 40] 100%"],[1130,"1x1 lycra rib","[Org Cot Slub 90-Vis10] 95%, Elasten 5%"],[1131,"1x1 lycra rib","[Org Cot Slub 90-Vis10] 95%, Viscose 5%"],[1132,"1x1 lycra rib","[Cot Slub 90-Vis 10] 95%, Elasten 5%"],[1133,"4x1 rib","[Cot 70-Vis 30] 100%"],[1134,"Micro Fleece","Polyester 100%"],[1135,"Faltback Rib","Cotton 34% 30/S, Cot Slub 48% 20/S, Filament 18% 75/D"],[1136,"fleece inside brushed","Cotton 41% 26/S, Filament 11% 75D/72F, [Cot 80-Recycle Poly 20] 48% 10/S"],[1137,"fleece brushed","[Org Cot 95-Vis 5] 70% 30/S, [Org Cot 95-Vis 5] 30% 20/S"],[1138,"1x1 rib","[Org Cot 70-Vis 30] 100%"],[1139,"fleece","Recycle Poly 60%, Cotton 40%"],[1140,"2x2 lyc rib","[BCI Cot 69-Recycle 30-Vis 1] 95%, Elasten 5%"],[1141,"french terry","Cotton 65% 26/S, Cotton 35% 10/S"],[1142,"2x2 lycra rib","[Cot 50-Vis 50] 92% 32/S CV, Elasten 8% 30/D Spandex"],[1143,"Jacquard Panel [Flat Knit]","Cotton 96%, Elasten 4%"],[1144,"Jacquard","Cotton 100% 26/S"],[1145,"Flat Back Rib","Cotton 43% 40/S, Filament 13% 75/D, Elasten 2% 20/D, Cotton 42% 34/S"],[1146,"1x1 flat knit lycra rib","Cotton 96%, Elasten 4%"],[1147,"single jersey","Viscose 55%, Lurex 42%, Elasten 3%"],[1148,"S/J","Viscose 55%, Lurex 42%, Elasten 3%"],[1149,"Diagonal Terry","Cotton 60% 30/S, Cotton 40% 10/S"],[1150,"Flat Back Rib","Cotton 100%"],[1151,"Lacost Terry","BCI Cot 90%, Polyester 10%"],[1152,"Jacquard","Polyester 85%, Linen 10%, Elasten 5%"],[1153,"fleece brushed","[Cot 95-Vis 5] 72% 30/S, [Cot 95-Vis 5] 28% 16/S"],[1154,"fleece brushed","[Cot 99-Vis 1] 72% 30/S, [Cot 99-Vis 1] 28% 16/S"],[1155,"2x2 flat knit rib","[Cot 80-Poly 20] 100%"],[1156,"lycra single jersey","[Poly 70%-Vis 30%] 94% 26/S, Elasten 6% 40/D"],[1157,"terry unbrashed","[Cot 60-Poly 40] 76% 20/S, [Cot 60-Poly 40] 24% 30/S"],[1158,"flat knit","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 86%, Polyester 14%"],[1159,"flat knit","[US Cot 50-Recycle Cot 20-Recycle Poly 30] 77%, Polyester 23%"],[1160,"lycra single jersey","[Cot 98-Vis 2] 45% 30/S Ecru Melange, [Poly 50-Vis 50] 50% 30/S VP, Elasten 5% 40/D Spandex"],[1161,"french terry","[BCI Cot 60-Poly 40] 100%"],[1162,"PIQUE JACQUARD","Cotton 75%, Polyester 20%, Elasten 5%"],[1163,"lycra terry fleece","Cotton 55%, Polyester 38%, Elasten 7%"],[1164,"1x1 lycra rib","Cotton 55%, Polyester 38%, Elasten 7%"],[1165,"french terry","[Org Cot 95-Vis 5] 65% 24/S, [Org Cot 95-Vis 5] 35% 20/S"],[1166,"2x2 flat knit rib","[Org Cot 95-Vis 5] 90%, Elasten 5%, Lurex 5%"],[1167,"2x2 flat knit rib","[Org Cot 95-Elasten 5] 95%, Lurex 5%"],[1168,"2x2 flat knit rib","[Org Cot 95-Vis 5] 95%, Lurex 5%"],[1169,"2x2 flat knit rib","Org Cot 95%, Lurex 5%"],[1170,"2x2 rib","[Org Cot 95-Vis 5] 100%"],[1171,"Pointal S/J","Cotton 100%"],[1172,"SINGLE JERSEY [OPEN END]","Cotton 100%"],[1173,"pique","[BCI Cot 75-Recycle Cot 25] 100%"],[1174,"S/J","[Cot 98-Vis 2] 53.5%, Cotton 46.5%"],[1175,"S/J","[Poly 65-Vis 35] 100%"],[1176,"fleece","[Cot 95-Els 5] 60% 30/S, [Cot 95-Els 5] 40%"],[1177,"Drp Ndle Lycra Interlock","Cotton 95%, Elasten 5%"],[1178,"8x2 Drop Needle Rib","[Cot 95-Els 5] 100%"],[1179,"S/J","[Cot 50-Poly 50] 100%"],[1180,"1x1 lycra rib","[Cot 50-Poly 50] 98%, Elasten 2%"],[1181,"S/J","[BCI Cot 70-Recycle Cot 30] 84%, Lurex 16%"],[1182,"lycra fleece","[Cot 80-Poly 20] 95%, Elasten 5%"],[1183,"FANCY SLUB JERSEY","Cotton 90%, Polyester 9%, Spandex 1%"],[1184,"single jersey","Viscose 67% 40/S, Lurex 30% 50/2, Elasten 3% 20/D"],[1185,"S/J","[Poly 65-Cot Slub 35] 100% Organic PC Slub"],[1186,"pointal rib","[Poly 65-Cot 35] 100%"],[1187,"S/J","[Modal 70-Poly 30] 100%"],[1188,"fleece","Cotton 63% 26/S, Cotton 35%, Elasten 2%"],[1189,"S/J","Modal 48%, Cotton 47%, Elasten 5%"],[1190,"french terry","Org Cot 65% 26/S, Org Cot 35%"],[1191,"french terry","[Cot 60-Poly 40] 65% 26/S, [Cot 60-Poly 40] 35%"],[1192,"french terry","[Cot 60-Recycle Poly 40] 65% 28/S, [Cot 60-Recycle Poly 40] 35%"],[1193,"interlock","Cotton 95%, Elasten 5%"],[1194,"S/J","[Cot 90-Vis 10] 57%, Cotton 14%, [Cot 60-Poly 40] 29%"],[1195,"S/J","[Cot 98-Vis 2] 50%, Cotton 50%"],[1196,"slub s/j","[Cot Slub 97-Poly 3] 100%"],[1197,"f/t","BCI Cot 76% 32/S, BCI Cot 24% 20/S"],[1198,"fleece brushed","[Poly 60%-Cot 40%] 75% 36/S, [Poly 60%-Cot 40%] 25%"],[1199,"flat knit","[BCI Cot 68-Recycle 30-Viscose 2] 75%, [BCI Cot 70-Recycle 30] 20%, Elasten 5%"],[1200,"S/J","[BCI Cot 68-Recycle 30-Viscose 2] 100%"],[1201,"1x1 rib","[Org Cot 70-Recycle 30] 100%"],[1202,"S/J","[Cot Slub 99-Vis 1] 100%"],[1203,"S/J","[Cot 90-Vis 10] 33.33%, Cotton 33.33%, [Cot 60-Poly 40] 33.34%"],[1204,"4x2 lycra rib","[BCI Cot 70-Recycle 30] 95%, Elasten 5%"],[1205,"S/J","Cotton 89%, [Cot 95-Vis 5] 11%"],[1206,"terry unbrush","[US Cot 50%-REC Cot 20%-REC Poly 30%] 40% 34/S, [US Cot 50%-REC Cot 20%-REC Poly 30%] 46% 12/S, Polyester 14%"],[1207,"fleece","[US Cot 50%-REC Cot 20%-REC Poly 30%] 40% 34/S, [US Cot 50%-REC Cot 20%-REC Poly 30%] 46% 12/S, Polyester 14%"],[1208,"1x1 Ly Rib","[US Cot 50%-REC Cot 20%-REC Poly 30%] 85%, Polyester 10%, Elasten 5%"],[1209,"terry","[BCI Cot 70-Recycle 30] 100%"],[1210,"fleece","[Cot 95-Vis 5] 65% 24/S, [Cot 95-Vis 5] 35% 20/S"],[1211,"fleece","[Cot 95-Vis 5] 70% 32/S, [Cot 95-Vis 5] 30% 20/S"],[1212,"fleece","BCI Cot 98%, Elasten 2%"],[1213,"lycra s/j","[Cot 60-Recycle Poly 40] 95%, Elasten 5%"],[1214,"lycra s/j","Org-OCA Cot 95%, Elasten 5%"],[1215,"interlock","Org-OCA Cot 100%"],[1216,"1x1 Ly Rib","Org-OCA Cot 95%, Elasten 5%"],[1217,"fleece","Org-OCA Cot 70% 32/S, Org-OCA Cot 30% 20/S"],[1218,"2x2 ly rib","Org-OCA Cot 95%, Elasten 5%"],[1219,"waffle","[BCI Cot 70-Recycle 30] 100%"],[1220,"S/J","Org-OCA Cot 100%"],[1221,"2x2 ly rib","[Poly 65-Org-OCA Cot 35] 95%, Elasten 5%"],[1222,"1x1 lycra rib","[BCI Cot 70-Recycle Cot 30] 98%, Elasten 2%"],[1223,"1x1 rib","Modal 69%, Polyester 31%"],[1224,"1x1 rib","[Modal 70-Poly 30] 100%"],[1225,"1x1 Ly Rib","[Modal 70-Poly 30] 95%, Elasten 5%"],[1226,"fleece","BCI Cot 76% 32/S, BCI Cot 24% 20/S"],[1227,"1x1 rib","[Poly 65-Org Cot 35] 100%"],[1228,"fleece","BCI Cot 76% 30/S, BCI Cot 24% 20/S"],[1229,"S/J","[Cotton 60% - Melange 40%] 100%"],[1230,"S/J","[Tencel 91 - Elasten 9] 100%"],[1231,"2x2 rib","[Org Cot 70-Vis 30] 100%"],[1232,"S/J","[Regenagri Cot 70%-Pre-Consumed Recycled Cot 30%] 100%"],[1233,"1x1 rib","[BCI Cot 75-Recycle Cot 25] 100%"],[1234,"Pointal S/J","Org Cot 100%"],[1235,"S/J","[Org Cot 60-Poly 40] 65%, Org Cot 35%"],[1236,"S/J","[Org Cot 70-Vis 30] 65%, Org Cot 35%"],[1237,"Baby Terry","[BCI Cot 70-Recycle Cot 30] 100%"],[1238,"Baby Terry","[BCI Cot 70-Recycle Cot 30] 95%, Elasten 5%"],[1239,"Baby fleece inside br","[BCI Cot 70-Recycle Cot 30] 100%"],[1240,"Baby fleece inside br","[BCI Cot 70-Recycle Cot 30] 95%, Elasten 5%"],[1241,"1x1 rib","[Modal 69-Poly 31] 100%"],[1242,"6x2 Flat Rib","[Poly 65-Cot 35] 92%, Elasten 8%"],[1243,"8x2 Rib","Cotton 100%"],[1244,"8x2 Rib","[Cot 80 - Recycle Cot 20] 100%"],[1245,"S/J","[BCI Cot 50 - Recycle Cot 50] 100%"],[1246,"2x2 lyc rib","[BCI Cot 70-Recycle Cot 30] 95%, Elasten 5%"],[1247,"2x2 rib","[BCI Cot 50 - Recycle Poly 50] 100%"],[1248,"flat knit","Org-OCA Cot 100%"],[1249,"1x1 rib","[BCI Cot 70-Recycle 30] 100%"],[1250,"S/J","[Cot 80 - Recycle Cot 20] 100%"],[1251,"1x1 Ly Rib","[Cot 80 - Recycle Cot 20] 95%, Elasten 5%"],[1252,"2x2 lycra rib","[Cot 80 - Recycle Cot 20] 95%, Elasten 5%"],[1253,"S/J","[Org Cot IC2 70-Recycle 30] 100%"],[1254,"pique","[BCI Cot 70-Recycle 30] 100%"],[1255,"2x2 lycra rib","[Org Cot IC2 70-Recycle 30] 95%, Elasten 5%"],[1256,"2x2 lycra rib","[Org Cot IC2 70-Org Recycle 30] 95%, Elasten 5%"],[1257,"lycra s/j","[Poly 65-Org-OCA Cot 35] 95%, Elasten 5%"],[1258,"2x2 flat knit rib","Polyester 100%"],[1259,"2x2 flat knit rib","Org-OCA Cot 100%"],[1260,"2x2 flat knit rib","Org-OCA Cot 95%, Lurex 5%"],[1261,"flat knit","[BCI Cot 70-Recycle 30] 70%, Polyester 30%"],[1262,"french terry","Cotton 73% 28/S, Cotton 27%"],[1263,"s/j","[Recycle Poly 67 -Ecovero Vis 33] 100%"],[1264,"2x2 rib","[Cot 70-Recycle 30] 100%"],[1265,"S/J","[Cot 65-Recycle Cot 30-Vis 5] 100%"],[1266,"2x2 rib","[Cot 65-Recycle Cot 30-Vis 5] 100%"],[1267,"lycra s/j","[Poly 65-Org Cot 35] 95%, Elasten 5%"],[1268,"Flat Knit Rib","Cotton 50%, Modal 50%"],[1269,"S/J","[Org Cot IC2 70-Rcycle Cot Slub 30] 100%"],[1270,"4x1 rib","[Cot 95-Vis 5] 100%"],[1271,"fleece inside brushed","[Cot 99-Vis 1] 50%, Cotton 35%, Polyester 15%"],[1272,"french terry","[Cot 95-Els 5] 100%"],[1273,"fleece","[Cot 51-Poly 49] 100%"],[1274,"1x1 flat knit rib","[Poly 65-Org Cot 35] 100%"],[1275,"S/J","[Modal 65- Poly 35] 100%"],[1276,"french terry","Cotton 95%, Elasten 5%"],[1277,"1x1 rib","[Cot 68- Poly 32] 100%"],[1278,"lycra s/j","[Org Cot IC2 70-Recycle 30] 95%, Elasten 5%"],[1279,"1x1 lycra rib","[Org Cot IC2 70-Recycle 30] 95%, Elasten 5%"],[1280,"s/j","Polyester 95%, Elasten 5%"],[1281,"CRINKEL LYCRA S/J","[Cot 96-Poly 4] 99%, Elasten 1%"],[1282,"S/J","[Cot 70-Recycle Cot 30] 100%"],[1283,"2x2 rib","[Cot 70-Recycle Cot 30] 100%"],[1284,"fleece","[Cot 80-Recycle Poly 20] 100%"],[1285,"french terry","[Cot 80-Recycle Poly 20] 100%"],[1286,"fleece","[Cot 70-Recycle Polyester 30] 100%"],[1287,"french terry","[Cot 70-Recycle Polyester 30] 100%"],[1288,"1x1 lycra rib","[Cot 80-Recycle Poly 20] 95%, Elasten 5%"],[1289,"1x1 lycra rib","[Cot 70-Recycle Polyester 30] 95%, Elasten 5%"],[1290,"2x2 lycra rib","[Cot 80-Recycle Poly 20] 95%, Elasten 5%"],[1291,"2x2 lycra rib","[Cot 70-Recycle Polyester 30] 95%, Elasten 5%"],[1292,"Pointal Lycra Jersey","Org Cot 95%, Elasten 5%"],[1293,"2x1 ly rib","Org Cot Slub 95%, Elasten 5%"],[1294,"1x1 Ly Rib","[Cot 70-Recycle Cot 30] 95%, Elasten 5%"],[1295,"Flat Knit Rib","[Org Cot IC2 70-Recycle 30] 95%, Elasten 5%"],[1296,"lycra s/j","[Cot 60-Poly 40] 92%, Elasten 8%"],[1297,"lycra s/j","Cot Slub 91%, Polyester 8%, Elasten 1%"],[1298,"pique","[Cot 60-Recycle Poly 40] 100%"],[1299,"fleece","[Cot 75-Recycle Poly 25] 100%"],[1300,"S/J","[Cot 80-Recycle Poly 20] 100%"],[1301,"lycra s/j","[Cot 70-Recycle 30] 95%, Elasten 5%"],[1302,"fleece","[Org Cot IC2 70-Recycle 30] 100%"],[1303,"terry","[Org Cot IC2 70-Recycle 30] 100%"],[1304,"single jersey","[Cot 75-Recycle Poly 25] 100%"],[1305,"2x2 rib","[Cot 75-Recycle Poly 25] 100%"],[1306,"1x1 rib","[Cot 75-Recycle Poly 25] 100%"],[1307,"slub fleece","[Cot 80-Recycle Poly 20] 100%"],[1308,"Slub Single Jersey","[Cot 80-Recycle Poly 20] 100%"],[1309,"2X2 Slub Rib","[Cot 80-Recycle Poly 20] 100%"],[1310,"fleece","[Cot 99-Vis 1] 50%, [75D-72F] 14%, [Cot 80-Poly 20] 36%"],[1311,"2x2 rib","[Cot 99-Vis 1] 50%, [75D-72F] 14%, [Cot 80-Poly 20] 36%"],[1312,"single jersey","[Cot 99-Vis 1] 50%, [75D-72F] 14%, [Cot 80-Poly 20] 36%"],[1313,"honeycomb","[Cot 65-Poly 35] 100%"],[1314,"fleece","[Cot 95-Vis 5] 50%, [75D-72F] 14%, [Cot 80-Poly 20] 36%"],[1315,"Herringbone Jacquard S/J","Cotton 100%"],[1316,"1x1 flat knit rib","[Org Cot IC2 70-Recycle 30] 95%, Elasten 5%"],[1317,"lycra s/j","[BCI Cot 70-Recycle Cot 30] 95%, Elasten 5%"],[1318,"f/t","Org-OCA Cot 65% 24/S, Org-OCA Cot 35% 20/S"],[1319,"S/J","[Poly 90 - Lurex 10] 100%"],[1320,"lycra s/j","Slub Viscose 95%, Elasten 5%"],[1321,"terry fleece brush","Cotton 64% 24/S, Cotton 36% 10/S"],[1322,"fleece","Cotton 50%, [75D-72F] 14%, [Cot 80-Recycle Poly 20] 36%"],[1323,"fleece","Cotton 54%, [75D-72F] 13%, [Cot 80-Recycle Poly 20] 33%"],[1324,"Slub Jersey","[Cot 80 - Recycle Cot 20] 100%"],[1325,"fleece","Cotton 50%, [75D-72F] 14%, [Cot 80-Poly 20] 36%"],[1326,"fleece","Cotton 54%, [75D-72F] 13%, [Cot 80-Poly 20] 33%"],[1327,"CRINKEL Jersey","Cotton 90%, [75D-72F] 6%, Elasten 4%"],[1328,"S/J","[BCI Cot 70-Recycle Cot 30] 100%"],[1329,"1x1 Ly Rib","[BCI Cot 70-Recycle Cot 30] 95%, Elasten 5%"],[1330,"terry fleece brushed","[Cot 50-Recycle Cot 10 - Recycle Polyester 40] 75% 32/S, [Cot 50-Recycle Cot 10 - Recycle Polyester 40] 25%"],[1331,"S/J","[Cot 50-Recycle Cot 10 - Recycle Polyester 40] 100%"],[1332,"2x2 ly rib","[Cot 50-Recycle Cot 10 - Recycle Polyester 40] 95%, Elasten 5%"],[1333,"2x2 ly rib","[Cot 70-Recycle Cot 30] 95%, Elasten 5%"],[1334,"S/J","[Org Cot Slub 70-Recycle 30] 100%"],[1335,"1x1 Ly Rib","[Org Cot 70-Recycle 30] 95%, Elasten 5%"],[1336,"4x2 rib","Viscose 95%, Elasten 5%"],[1337,"pointal rib","Org Cot 100%"],[1338,"4x1 rib","[Poly 65-Cot 35] 100%"],[1339,"lycra s/j","Ecovero Viscose 95%, Elasten 5%"],[1340,"s/j","Ecovero Viscose 100%"],[1341,"2x2 lyc rib","[Org Cot 70-Recycle 30] 95%, Elasten 5%"],[1342,"1x1 rib","[Org Cot 85-Vis 15] 100%"],[1343,"pique","[Org Cot IC2 70-Rcycle Cot 30] 100%"],[1344,"flat knit","[Org Cot IC2 70-Rcycle Cot 30] 100%"],[1345,"waffle","[Cot 80-Poly 20] 60%, Filament 40%"],[1346,"interlock","[Poly 65-Org Cot 35] 100%"],[1347,"2x2 rib","Lurex 4%, Viscose 46%, Polyester 33%, Polyamide 17%"],[1348,"1x1 lycra rib","Org Cot 96%, Elasten 4%"],[1349,"1x1 rib","Org Cot 96%, Elasten 4%"],[1350,"S/J","Cot Marl 82%, [Cot 60-Poly 40] 18%"],[1351,"fleece brushed","[Cot 60-Poly 40] 75%, [Cot 80-Poly 20] 25%"],[1352,"2x2 lycra flat knit rib","Org Cot 95%, Elasten 5%"],[1353,"Jacquard Rib","BCI Cot 50%, Polyester 50%"],[1354,"pique","[Cot 75-Recycle Cot 25] 100%"],[1355,"S/J","[Cot 75-Recycle Cot 25] 100%"],[1356,"1x1 rib","[Cot 75-Recycle Cot 25] 100%"],[1357,"4x1 rib","Org Cot 100%"],[1358,"4x1 rib","[Org Cot 70-Vis 30] 100%"],[1359,"S/J","Cot Pima 100%"],[1360,"Jacquard Rib","Cotton 70% 26/S, Cotton 30% 40/S"],[1361,"Jacquard Rib","Cotton 95%, Elasten 5%"],[1362,"terry unbrushed","Cotton 75% 30/S, Cotton 25%"],[1363,"S/J","Org Cot Slub [ S twist and Z twist] 100%"],[1364,"S/J","[Org Cot IC2 69-Recycle 30-Vis 1] 100%"],[1365,"2x2 ly rib","[Org Cot IC2 69-Recycle 30-Vis 1] 95%, Elasten 5%"],[1366,"terry fleece brushed","[Cot 50-Recycle Cot 20-Recycle Poly 30] 100%"],[1367,"2x2 lycra rib","[Cot 50-Recycle Cot 20-Recycle Poly 30] 95%, Elasten 5%"],[1368,"S/J","[Viscose 46-Polyester 37-Nylon 17] 100%"],[1369,"waffle","Cotton 75%, Filament 25%"],[1370,"8x2 Lyc Rib","Cotton 95%, Elasten 5%"],[1371,"S/J","[Org Cot 95-White Vis 5] 100%"],[1372,"Lycra-Interlock","[Org Cot IC2 70-Recycle 30] 95%, Elasten 5%"],[1373,"Lycra-Interlock","BCI Cot 95%, Elasten 5%"],[1374,"1x1 Ly Rib","Cotton 95%, Viscose 1%, Elasten 4%"],[1375,"fleece","Cotton 97%, Polyester 2%, Elasten 1%"],[1376,"S/J","Cotton 63%, Polyester 35%, Elasten 2%"],[1377,"lycra s/j","[Org Cot IC2 69-Recycle 30-Vis 1] 95%, Elasten 5%"],[1378,"1x1 lycra rib","[Org Cot IC2 69-Recycle 30-Vis 1] 95%, Elasten 5%"],[1379,"pointal lyc rib","Org Cot 95%, Elasten 5%"],[1380,"pointal lyc rib","Cotton 95%, Elasten 5%"],[1381,"1x1 rib","[Org Cot IC2 70-Recycle 30] 100%"],[1382,"2x2 rib","[Org Cot IC2 70-Recycle 30] 100%"],[1383,"1x1 Rib Flatback","[Recycle Poly 70- Cot 30] 100%"],[1384,"S/J","Cotton 85%, Silk 15%"],[1385,"terry fleece brushed","[Cot 50-Recycle Cot 20-Recycle Poly 30] 76% 30/S, [Cot 50-Recycle Cot 20-Recycle Poly 30] 24% 20/S"],[1386,"terry fleece brushed","[Cot 50-Recycle Cot 20-Recycle Poly 30] 76% 32/S, [Cot 50-Recycle Cot 20-Recycle Poly 30] 24% 20/S"],[1387,"lycra pique","[Org Cot IC2 70-Recycle 30] 95%, Elasten 5%"],[1388,"ottoman rib","Cotton 100%"],[1389,"Slub Pique","[Cot 60-Poly 40] 100%"],[1390,"S/J Ring Spun","Cotton 100%"],[1391,"1x1 Rib Ring Spun","Cotton 100%"],[1392,"6x2 Lycra Rib","[Org Cot 70-Recycle 30] 95%, Elasten 5%"],[1393,"2x2 rib","[Org Cot 70-Recycle 30] 100%"],[1394,"2x2 flat knit rib","[Org Cot 70-Recycle 30] 95%, Elasten 5%"],[1395,"pique","Cotton 95%, Elasten 5%"],[1396,"terry","[BCI Cot 56-Recycle Cot 12-Recycle Poly 32] 100%"],[1397,"fleece","[BCI Cot 56-Recycle Cot 12-Recycle Poly 32] 100%"],[1398,"S/J","[BCI Cot 56-Recycle Cot 12-Recycle Poly 32] 100%"],[1399,"lycra s/j","[BCI Cot 56-Recycle Cot 12-Recycle Poly 32] 95%, Elasten 5%"],[1400,"1x1 Ly Rib","[BCI Cot 56-Recycle Cot 12-Recycle Poly 32] 95%, Elasten 5%"],[1401,"2x2 ly rib","[BCI Cot 56-Recycle Cot 12-Recycle Poly 32] 95%, Elasten 5%"],[1402,"lycra s/j","[Org Cot 69-Recycle 30-Vis 1] 95%, Elasten 5%"],[1403,"crinkle lyc s/j","[Org Cot 67-Poly 31] 98%, Elasten 2%"],[1404,"Seer Sucker","Cotton 96%, Elasten 4%"],[1405,"pique","[Org Cot 70-Recycle 30] 100%"],[1406,"1x1 flat knit rib","[Org Cot 70-Recycle 30] 100%"],[1407,"2x2 rib","Cotton 97%, Elasten 3%"],[1408,"6x1 Rib","Cotton 95%, Elasten 5%"],[1409,"Jacquard","Cotton 100%"],[1410,"2x2 lycra flat knit rib","Cotton 95%, Elasten 5%"],[1411,"terry fleece unbrushed","[Cot 60-Poly 40] 75% 30/S, [Cot 80-Poly 20] 25%"],[1412,"Seer Sucker","Cotton 100%"],[1413,"S/J","[Cot Slub 70-Recycle Cot 30] 100%"],[1414,"2x2 lyc rib","[Cot Slub 70-Recycle Cot 30] 95%, Elasten 5%"],[1415,"8x4 Lyc Rib","Cotton 47%, Modal 47%, Elasten 6%"],[1416,"pointal rib","[CmiA mb 50-Viscose 50] 100%"],[1417,"terry towal","Cotton 87%, [75D-72F] 13%"],[1418,"french terry","[Cot 95-Vis 5] 65% 20/S, [Cot 95-Vis 5] 35% 16/S"],[1419,"4x2 rib","Org Cot 100%"],[1420,"interlock","Giza Cot 100%"],[1421,"Jacquard double lacost","Cotton 100%"],[1422,"slub s/j","[Org Cot 70-Recycle 30] 100%"],[1423,"french terry","[Cot 98-Vis 2] 65% 26/S, [Cot 98-Vis 2] 35%"],[1424,"terry fleece unbrush","[Cot 50 - Recycle Cot 10 - Recycle Poly 40] 100%"],[1425,"1x1 rib","[Cot 97-Poly 3] 100%"],[1426,"S/J","[Cot 97-Poly 3] 100%"],[1427,"6x2 Lycra Rib","[BCI Cot 70-Recycle 30] 95%, Elasten 5%"],[1428,"S/J","Org Cot 67%, Recycle Cot 30%, Polyester 3%"],[1429,"1x1 Ly Rib","[Recycle Poly 60-Vis 40] 95%, Elasten 5%"],[1430,"12x5 rib","Cotton 100%"],[1431,"2x2 ly rib","[BCI Cot 94-Viscose 1] 95%, Elasten 5%"],[1432,"1x1 Ly Rib","[BCI Cot 94-Viscose 1] 95%, Elasten 5%"],[1433,"lycra s/j","[BCI Cot 94-Viscose 1] 95%, Elasten 5%"],[1434,"2x2 ly rib","[BCI Cot 93-Viscose 2] 95%, Elasten 5%"],[1435,"fleece brushed","Cotton 78%, Recycle Polyester 20%, Viscose 2%"],[1436,"s/j design","Cotton 22% 10/S, [Org Cot 70-Recycle 30] 63% 16/S, [Org Cot 70-Recycle 30] 15% 30/S"],[1437,"s/j neps","[Org Cot 67-Recycle 30-Poly Neps 3] 100%"],[1438,"12x5 rib","Cotton 95%, Elasten 5%"],[1439,"4x2 lycra rib","[Cot 57-Poly 38] 95%, Elasten 5%"],[1440,"fleece","[Cot 60-Poly 40] 45%, [75D-72F] 14%, [Cot 80-Poly 20] 41%"],[1441,"ottoman rib","[Cot 80-Poly 20] 100%"],[1442,"Baby Terry","[BCI Cot 80-Recycle Poly 20] 100%"],[1443,"4x1 Ly Rib","Cotton 96%, Elasten 4%"],[1444,"slub s/j","Org Cot 100%"],[1445,"french terry","[Org Cot 55-Recycle Cot 12-Recycle Poly 32-Vis 1] 100%"],[1446,"2x1 ly rib","[Cot 99-Vis 1] 95%, Elasten 5%"],[1447,"S/J","[Cot 90-Vis 10] 80%, Poly 20%"],[1448,"2x2 rib","[Cot 90-Vis 10] 80%, Poly 20%"],[1449,"s/j design","[Org Cot 68-Recycle Cot 30] 98%, Elasten 2%"],[1450,"S/J","Cotton 77% 24/S, Cotton 23% 20/S"],[1451,"waffle","[Poly 65-Cot 35] 100%"],[1452,"lycra s/j","[Recycle Poly 65 -Vis 35] 95%, Elasten 5%"],[1453,"2x2 rib","[Cot 80 - Recycle Cot 20] 100%"],[1454,"Flat Knit Rib","Viscose 95%, Elasten 5%"]];
+
+</script>
+<script>
+"use strict";
+var PAGE = 60;
+var shown = PAGE;
+var activeFilter = "all";
+var current = [];
+var nearOpen = false; /* কাছাকাছি ফলাফল default-এ লুকানো */
+
+var qEl = document.getElementById("q");
+var clearBtn = document.getElementById("clearBtn");
+var resultsEl = document.getElementById("results");
+var countEl = document.getElementById("count");
+var moreBtn = document.getElementById("moreBtn");
+var emptySlot = document.getElementById("emptySlot");
+var toastEl = document.getElementById("toast");
+
+/* ---------- search helpers ---------- */
+var BN_DIGITS = {"০":"0","১":"1","২":"2","৩":"3","৪":"4","৫":"5","৬":"6","৭":"7","৮":"8","৯":"9"};
+function norm(s){
+  return String(s).replace(/[০-৯]/g, function(d){ return BN_DIGITS[d]; })
+    .toLowerCase()
+    .replace(/s\s*\/\s*j/g, " sj ")
+    .replace(/f\s*\/\s*t/g, " ft ")
+    .replace(/(\d)\s*x\s*(\d)/g, "$1x$2")
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .replace(/(^| )sl(?= |$)/g, " ")
+    .replace(/\s+/g, " ").trim();
+}
+/* একই জিনিসের ভিন্ন নাম এক রূপে আনা — cotton=cot, elastane=elasten ইত্যাদি */
+var CANON = {
+  cotton:"cot", organic:"org", polyester:"poly", viscose:"vis",
+  recycled:"recycle", rcycle:"recycle", elastane:"elasten", spandex:"elasten",
+  lycra:"ly", lyc:"ly", single:"sj", jersey:"sj",
+  french:"ft", terry:"ft", ribbed:"rib"
+};
+function canon(t){ return CANON[t] || t; }
+function canonSet(words){
+  var set = {};
+  words.forEach(function(w){ set[canon(w)] = true; });
+  return set;
+}
+var SYN = {
+  cotton:["cot","cotton"], cot:["cot","cotton"],
+  organic:["org","organic"], org:["org","organic"],
+  polyester:["poly","polyester"], poly:["poly","polyester"],
+  viscose:["vis","viscose"], vis:["vis","viscose"],
+  recycled:["recycle","recycled"], recycle:["recycle","recycled"],
+  elastane:["elasten","elastane"], elasten:["elasten","elastane"],
+  spandex:["elasten","spandex"],
+  lycra:["lycra","lyc","ly"], lyc:["lyc","lycra","ly"], ly:["ly","lyc","lycra"],
+  jersey:["sj","jersey"], single:["sj","single"], sj:["sj"],
+  french:["ft","french"], terry:["ft","terry"], ft:["ft"],
+  ribbed:["rib"]
+};
+function tokenAlts(t){ return SYN[t] || [t]; }
+
+/* precompute searchable words per row */
+var ROWS = DATA.map(function(r){
+  var cons = norm(r[1]), comp = norm(r[2]);
+  var extra = "";
+  if (/(^| )sj( |$)/.test(cons)) extra += " single jersey";
+  if (/(^| )ft( |$)/.test(cons)) extra += " french terry";
+  if (/(^| )(ly|lyc|lycra)( |$)/.test(cons)) extra += " lycra";
+  var consWords = cons.split(" ").filter(Boolean);
+  var compWords = comp.split(" ").filter(Boolean);
+  /* "[BCI Cot 70-Recycle 30] 100%" — শেষের 100% হলো blend-এর মোট,
+     আলাদা fiber নয়; exact match-এ এটা বাড়তি হিসেবে ধরা হবে না */
+  var total100 = r[2].indexOf("[") !== -1 && compWords[compWords.length - 1] === "100";
+  var exactWords = consWords.concat(total100 ? compWords.slice(0, -1) : compWords);
+  return {
+    sl: r[0], cons: r[1], comp: r[2],
+    consWords: (cons + extra).split(" ").filter(Boolean),
+    compWords: compWords,
+    consNorm: cons,
+    total100: total100,
+    compSet: canonSet(compWords),
+    /* exact match যাচাইয়ের জন্য আসল শব্দগুলো (synonym ছাড়া), canonical রূপে */
+    exactSet: canonSet(exactWords)
+  };
+});
+
+function wordScore(words, alts){
+  var best = 0;
+  for (var i = 0; i < words.length; i++){
+    for (var j = 0; j < alts.length; j++){
+      var w = words[i], a = alts[j];
+      if (w === a) return 3;
+      if (a.length >= 2 && w.indexOf(a) === 0) best = Math.max(best, 2);
+      else if (a.length >= 3 && w.indexOf(a) !== -1) best = Math.max(best, 1);
+    }
+  }
+  return best;
+}
+
+/* হুবহু মিল: খোঁজা প্রতিটা শব্দ row-তে ঠিকঠাক আছে, আর row-তে বাড়তি
+   কোনো fiber/সংখ্যা নেই — শুধু BCI / Org-এর মতো cotton-এর ধরন বাড়তি থাকতে পারে।
+   যেমন "100% cotton slub s/j" → Cot Slub 100% (337), BCI (264), Org (366);
+   কিন্তু "[Cot Slub 70-Vis 30] 100%" হুবহু মিল নয়, ওটা কাছাকাছি ফলাফল। */
+var QUALIFIERS = { bci: true, org: true };
+/* slub/marl জাতীয় শব্দ composition-এ থাকলেই হুবহু মিল — শুধু construction-এ
+   থাকলে (যেমন "slub s/j" + "Org Cot 100%") সেটা কাছাকাছি ফলাফল */
+var COMP_MODIFIERS = { slub: true, marl: true, melange: true };
+function exactInfo(row, querySet, tokenCount){
+  if (tokenCount < 2) return null;
+  var extras = 0;
+  for (var w in row.exactSet){
+    if (!querySet[w]){
+      if (!QUALIFIERS[w]) return null;
+      extras++;
+    }
+  }
+  for (var q in querySet){
+    if (q === "100" && row.total100) continue;
+    if (!row.exactSet[q]) return null;
+    if (COMP_MODIFIERS[q] && !row.compSet[q]) return null;
+  }
+  return extras; /* বাড়তি qualifier যত কম, মিল তত হুবহু */
+}
+
+function search(query){
+  var tokens = norm(query).split(" ").filter(Boolean);
+  var querySet = canonSet(tokens);
+  var out = [];
+  for (var i = 0; i < ROWS.length; i++){
+    var row = ROWS[i];
+    if (activeFilter !== "all" && !FILTERS[activeFilter].test(row)) continue;
+    if (!tokens.length){ out.push({row: row, score: 0, exact: false, extras: 0}); continue; }
+    var score = 0, ok = true, slHit = false;
+    for (var t = 0; t < tokens.length; t++){
+      var tok = tokens[t];
+      if (tokens.length === 1 && /^\d+$/.test(tok) && String(row.sl) === tok){ score += 100; slHit = true; continue; }
+      var alts = tokenAlts(tok);
+      var cs = wordScore(row.consWords, alts);
+      var ps = wordScore(row.compWords, alts);
+      var s = Math.max(cs * 2, ps); /* construction match counts double */
+      if (s === 0){ ok = false; break; }
+      score += s;
+    }
+    if (!ok) continue;
+    var extras = slHit ? 0 : exactInfo(row, querySet, tokens.length);
+    out.push({row: row, score: score, exact: extras !== null, extras: extras || 0});
+  }
+  out.sort(function(a, b){
+    if (a.exact !== b.exact) return a.exact ? -1 : 1;
+    if (a.exact && a.extras !== b.extras) return a.extras - b.extras;
+    return b.score - a.score || a.row.sl - b.row.sl;
+  });
+  return out;
+}
+
+/* ---------- filters ---------- */
+function consHas(row, re){ return re.test(row.consNorm); }
+var FILTERS = {
+  all:      { label: "সব",       test: function(){ return true; } },
+  sj:       { label: "S/J",      test: function(r){ return consHas(r, /(^| )sj( |$)/); } },
+  rib:      { label: "Rib",      test: function(r){ return consHas(r, /rib/); } },
+  fleece:   { label: "Fleece",   test: function(r){ return consHas(r, /fleece|flce/); } },
+  lycra:    { label: "Lycra",    test: function(r){ return consHas(r, /(^| )(ly|lyc|lycra)( |$)/); } },
+  pique:    { label: "Pique",    test: function(r){ return consHas(r, /pique/); } },
+  interlock:{ label: "Interlock",test: function(r){ return consHas(r, /interlock|intrlock/); } },
+  ft:       { label: "F/T",      test: function(r){ return consHas(r, /(^| )ft( |$)/); } }
+};
+var filtersEl = document.getElementById("filters");
+Object.keys(FILTERS).forEach(function(key){
+  var n = ROWS.filter(FILTERS[key].test).length;
+  var b = document.createElement("button");
+  b.type = "button";
+  b.className = "fchip";
+  b.setAttribute("aria-pressed", key === activeFilter ? "true" : "false");
+  b.innerHTML = FILTERS[key].label + '<span class="n">' + n + "</span>";
+  b.addEventListener("click", function(){
+    activeFilter = key;
+    Array.prototype.forEach.call(filtersEl.children, function(c){ c.setAttribute("aria-pressed", "false"); });
+    b.setAttribute("aria-pressed", "true");
+    shown = PAGE; nearOpen = false;
+    render();
+  });
+  filtersEl.appendChild(b);
+});
+
+/* ---------- examples ---------- */
+var EXAMPLES = ["100% cotton slub s/j", "1x1 ly rib org cot 95% elasten 5%", "s/j bci cot 70 recycle 30", "pique cotton 100", "163"];
+var exWrap = document.getElementById("examples");
+EXAMPLES.forEach(function(ex){
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "ex"; b.textContent = ex;
+  b.addEventListener("click", function(){
+    qEl.value = ex; shown = PAGE; nearOpen = false; render();
+    qEl.focus();
+  });
+  exWrap.appendChild(b);
+});
+
+/* ---------- rendering ---------- */
+function esc(s){
+  return String(s).replace(/[&<>"']/g, function(c){
+    return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+  });
+}
+function highlight(text, tokens){
+  var safe = esc(text);
+  var words = [];
+  tokens.forEach(function(t){
+    if (t.length >= 2 && !/^\d+$/.test(t)) words = words.concat(tokenAlts(t));
+  });
+  var pats = words.map(function(t){ return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); });
+  if (!pats.length) return safe;
+  try {
+    return safe.replace(new RegExp("(" + pats.join("|") + ")", "gi"), "<mark>$1</mark>");
+  } catch (e) { return safe; }
+}
+
+function cardHtml(item, tokens){
+  var r = item.row;
+  return '<article class="card' + (item.exact ? " exact" : "") + '">' +
+    '<div class="sl"><small>SL</small><b>' + r.sl + "</b></div>" +
+    '<div class="card-main">' +
+      '<div class="cons">' + highlight(r.cons, tokens) + "</div>" +
+      '<div class="comp">' + highlight(r.comp, tokens) + "</div>" +
+    "</div>" +
+    '<button type="button" class="copy" data-sl="' + r.sl + '" aria-label="SL ' + r.sl + ' copy করুন">Copy</button>' +
+  "</article>";
+}
+function gridHtml(items, tokens){
+  var html = '<div class="grid">';
+  for (var i = 0; i < items.length; i++) html += cardHtml(items[i], tokens);
+  return html + "</div>";
+}
+
+function render(){
+  var query = qEl.value.trim();
+  clearBtn.classList.toggle("show", query.length > 0);
+  current = search(query);
+  var tokens = norm(query).split(" ").filter(Boolean);
+  var total = current.length;
+  var exact = current.filter(function(it){ return it.exact; });
+  var near = current.filter(function(it){ return !it.exact; });
+  /* হুবহু মিল থাকলে কাছাকাছিগুলো লুকানো থাকে; হুবহু মিল না থাকলে সবই দেখানো হয় */
+  var split = query.length > 0 && exact.length > 0;
+  var nearSlice = near.slice(0, shown);
+
+  if (!query && activeFilter === "all"){
+    countEl.innerHTML = "সব fabrication <small>— মোট " + total + "টি, SL নম্বর অনুযায়ী সাজানো</small>";
+  } else if (split){
+    countEl.innerHTML = "সঠিক মিল " + exact.length + "টি" +
+      (near.length ? ' <small>— আরো ' + near.length + "টি কাছাকাছি ফলাফল নিচে আছে</small>" : "");
+  } else {
+    countEl.innerHTML = total + "টি পাওয়া গেছে" +
+      (total > nearSlice.length ? ' <small>— প্রথম ' + nearSlice.length + "টি দেখানো হচ্ছে</small>" : "") +
+      (query && total > 0 ? ' <small>— হুবহু মিল পাওয়া যায়নি, কাছাকাছিগুলো দেখানো হচ্ছে</small>' : "");
+  }
+
+  var html = "";
+  if (split){
+    html += '<h2 class="section-title"><span class="badge">✓ সঠিক মিল</span>' +
+      "<small>Exact match — " + exact.length + "টি</small></h2>";
+    html += gridHtml(exact, tokens);
+    if (near.length){
+      html += '<div class="near-toggle-wrap"><button type="button" id="nearToggle" aria-expanded="' + nearOpen + '">' +
+        (nearOpen ? "কাছাকাছি ফলাফল লুকান ▲" : "কাছাকাছি ফলাফল দেখুন (" + near.length + "টি) ▼") +
+        "</button></div>";
+      if (nearOpen){
+        html += '<h2 class="section-title">কাছাকাছি ফলাফল <small>' + near.length + "টি — হুবহু মিল নয়, যাচাই করে নিন</small></h2>";
+        html += gridHtml(nearSlice, tokens);
+      }
+    }
+  } else {
+    html += gridHtml(nearSlice, tokens);
+  }
+  resultsEl.innerHTML = html;
+
+  if (total === 0){
+    var words = query.split(/\s+/).filter(Boolean);
+    emptySlot.innerHTML =
+      '<div class="empty"><div class="big" aria-hidden="true">🔍</div>' +
+      "<h2>কিছু পাওয়া যায়নি</h2>" +
+      "<p>“" + esc(query) + "” দিয়ে কোনো fabrication মেলেনি। কম শব্দ দিয়ে খুঁজুন — যেমন শুধু <b>rib org 95</b> বা <b>fleece poly</b>। বানানটা ERP-র মতো করে লিখলেও ভালো মেলে (যেমন Elasten, Org Cot)।</p>" +
+      '<div class="actions">' +
+      (words.length > 1 ? '<button type="button" class="btn-primary" id="dropLast">শেষ শব্দ বাদ দিয়ে খুঁজুন</button>' : "") +
+      '<button type="button" class="btn-ghost" id="resetAll">সব fabrication দেখুন</button>' +
+      "</div></div>";
+    var dl = document.getElementById("dropLast");
+    if (dl) dl.addEventListener("click", function(){
+      qEl.value = words.slice(0, -1).join(" "); shown = PAGE; nearOpen = false; render(); qEl.focus();
+    });
+    document.getElementById("resetAll").addEventListener("click", resetAll);
+  } else {
+    emptySlot.innerHTML = "";
+  }
+
+  var nearVisible = !split || nearOpen;
+  moreBtn.hidden = !nearVisible || near.length <= shown;
+  if (!moreBtn.hidden){
+    moreBtn.textContent = "আরো দেখুন (" + (near.length - shown) + "টি বাকি)";
+  }
+}
+
+function resetAll(){
+  qEl.value = "";
+  activeFilter = "all";
+  Array.prototype.forEach.call(filtersEl.children, function(c, i){
+    c.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+  });
+  shown = PAGE; nearOpen = false;
+  render();
+}
+
+var toastTimer = null;
+function toast(msg){
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+}
+
+resultsEl.addEventListener("click", function(e){
+  if (e.target.closest && e.target.closest("#nearToggle")){
+    nearOpen = !nearOpen;
+    render();
+    return;
+  }
+  var btn = e.target.closest ? e.target.closest(".copy") : null;
+  if (!btn) return;
+  var sl = Number(btn.getAttribute("data-sl"));
+  var row = ROWS[sl - 1] && ROWS[sl - 1].sl === sl ? ROWS[sl - 1]
+          : ROWS.filter(function(r){ return r.sl === sl; })[0];
+  if (!row) return;
+  var text = "SL " + row.sl + " — " + row.cons + " — " + row.comp;
+  function done(){ toast("Copy হয়েছে: SL " + row.sl); }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+  } else { fallbackCopy(text); done(); }
+});
+function fallbackCopy(text){
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  document.body.removeChild(ta);
+}
+
+var debounce = null;
+qEl.addEventListener("input", function(){
+  clearTimeout(debounce);
+  debounce = setTimeout(function(){ shown = PAGE; nearOpen = false; render(); }, 90);
+});
+clearBtn.addEventListener("click", function(){
+  qEl.value = ""; shown = PAGE; nearOpen = false; render(); qEl.focus();
+});
+moreBtn.addEventListener("click", function(){
+  shown += PAGE; render();
+});
+
+/* ---------- boot ---------- */
+(function boot(){
+  var qp = "";
+  try {
+    var mm = /[?&]q=([^&]*)/.exec(location.search);
+    if (mm) qp = decodeURIComponent(mm[1].replace(/\+/g, " "));
+  } catch (e) {}
+
+  if (typeof DATA === "undefined" || !DATA || !DATA.length || typeof ROWS === "undefined"){
+    countEl.textContent = "";
+    resultsEl.innerHTML = '<div class="empty"><h2>লিস্ট লোড হয়নি</h2>' +
+      '<p>ইন্টারনেট একটু দুর্বল থাকলে মাঝে মাঝে এমন হতে পারে। নিচের বাটনে চাপ দিন, আবার লোড হবে।</p>' +
+      '<div class="actions"><button type="button" class="btn-primary" id="retryLoad">আবার লোড করুন</button></div></div>';
+    var rb = document.getElementById("retryLoad");
+    if (rb) rb.addEventListener("click", function(){ location.reload(); });
+    return;
+  }
+  try {
+    var tn = document.getElementById("totalN");
+    if (tn) tn.textContent = String(DATA.length).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    if (qp){ qEl.value = qp; }
+    render();
+  } catch (err) {
+    countEl.textContent = "";
+    resultsEl.innerHTML = '<div class="empty"><h2>কিছু একটা গড়বড় হয়েছে</h2>' +
+      '<p>পেজটা আবার লোড করলে ঠিক হয়ে যাবে।</p>' +
+      '<div class="actions"><button type="button" class="btn-primary" onclick="location.reload()">আবার লোড করুন</button></div></div>';
+  }
+})();
+</script>
+</body>
+</html>
